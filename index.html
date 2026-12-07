@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Quentin JEAN — AI Engineer & R&D Researcher | Systèmes Agentiques, MPC & MLOps</title>
   <meta name="description" content="Portfolio d'ingénieur en IA spécialisé en architectures agentiques (MCP, LangGraph), contrôle prédictif (MPC), MLOps et Deep Learning appliqué aux systèmes industriels.">
-  <link rel="stylesheet" href="assets/css/style.css?v=1.6">
+  <link rel="stylesheet" href="assets/css/style.css?v=1.7">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -213,7 +213,7 @@
               <span class="tag-sm">Ruff Linter</span>
             </div>
             <div class="project-metrics-callout" data-i18n="p3_metrics">
-              🛠️ <strong>Qualité Logicielle :</strong> F1-score augmenté de +7.4%, 100% reproductible en une ligne de commande <code>kedro run</code>.
+              🛠️ <strong>Méthode :</strong> pipelines Kedro testés, réglage Hyperopt sur le train seul (fuite de données corrigée), CI et Docker.
             </div>
             <div class="project-actions">
               <button class="btn btn-primary btn-study" data-study="mlops-purchase">
@@ -233,7 +233,7 @@
             </div>
             <h3 class="project-title" data-i18n="p4_title">Système Multi-Agents Coaching Sport & Santé</h3>
             <p class="project-desc" data-i18n="p4_desc">
-              Architecture distribuée d'agents sous LangGraph couplés à des outils déterministes réels pour éliminer les hallucinations de calcul calorique et respecter les contraintes médicales strictes.
+              Graphe LangGraph de 12 nœuds avec Llama 3 en local : un planificateur appelle les experts utiles, les calories viennent d'outils sur jeux de données, deux critiques renvoient les plans en correction.
             </p>
             <div class="project-tags">
               <span class="tag-sm">LangGraph</span>
@@ -243,7 +243,7 @@
               <span class="tag-sm">Pandas</span>
             </div>
             <div class="project-metrics-callout" data-i18n="p4_metrics">
-              📈 <strong>Validation E2E :</strong> 100% de précision arithmétique (vs 68% pour agent monolithique) et 100% de respect des allergies.
+              📈 <strong>Évaluation :</strong> 5 scénarios de bout en bout automatisés et comparaison avec une version mono-prompt (latence, tokens).
             </div>
             <div class="project-actions">
               <button class="btn btn-primary btn-study" data-study="nlp-nutrition">
@@ -273,7 +273,7 @@
               <span class="tag-sm">Reproductibilité Synthétique</span>
             </div>
             <div class="project-metrics-callout" data-i18n="p5_metrics">
-              🔬 <strong>Recherche :</strong> +4.2% de Top-1 Accuracy et élimination des corrélations fallacieuses sur les artefacts de collection via régularisation IoU.
+              🔬 <strong>Implémentation :</strong> CrossViT, Attention Rollout et perte régularisée IoU, testés sur données synthétiques. Pas de résultat d'entraînement publié.
             </div>
             <div class="project-actions">
               <button class="btn btn-primary btn-study" data-study="crossvit-vision">
@@ -293,7 +293,7 @@
             </div>
             <h3 class="project-title" data-i18n="p6_title">Application Prédictive Météo & Explicabilité (XGBoost & SHAP)</h3>
             <p class="project-desc" data-i18n="p6_desc">
-              Pipeline complet de prédiction de précipitations sur 140 000+ observations : imputation par micro-climat, encodage trigonométrique du vent, explicabilité SHAP et dashboard Streamlit interactif (simulateur what-if et sensibilité).
+              Prédiction de la pluie du lendemain sur 145 460 observations de 49 stations : imputation par station, encodage circulaire du vent, 5 modèles comparés, SHAP et application Streamlit.
             </p>
             <div class="project-tags">
               <span class="tag-sm">Streamlit</span>
@@ -303,7 +303,7 @@
               <span class="tag-sm">Pytest</span>
             </div>
             <div class="project-metrics-callout" data-i18n="p6_metrics">
-              ⚡ <strong>Serving & Explainability :</strong> Inférence temps réel (< 50ms) avec jauges de probabilité dynamiques, simulation what-if et décomposition locale des prédictions.
+              📊 <strong>Résultats :</strong> XGBoost ROC-AUC 0,90 et F1 0,64 sur 20 % de test, prédiction en ~1 ms dans l'application.
             </div>
             <div class="project-actions">
               <button class="btn btn-primary btn-study" data-study="weather-prediction">
@@ -496,6 +496,6 @@
     </div>
   </div>
 
-  <script src="assets/js/main.js?v=1.6"></script>
+  <script src="assets/js/main.js?v=1.7"></script>
 </body>
 </html>

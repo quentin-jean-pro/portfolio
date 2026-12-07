@@ -60,25 +60,25 @@ const I18N = {
     p3_origin: "CY Tech Ingénierie",
     p3_title: "Pipeline MLOps Industrialisé sous Kedro",
     p3_desc: "Pipeline de Machine Learning production-ready avec orchestration Kedro (loading, processing, training), optimisation bayésienne des hyperparamètres (Hyperopt TPE) et suite de tests automatisés.",
-    p3_metrics: "🛠️ <strong>Qualité Logicielle :</strong> F1-score augmenté de +7.4%, 100% reproductible en une ligne de commande <code>kedro run</code>.",
+    p3_metrics: "🛠️ <strong>Méthode :</strong> pipelines Kedro testés, réglage Hyperopt sur le train seul (fuite de données corrigée), CI et Docker.",
 
     p4_cat: "Systèmes Agentiques & NLP",
     p4_origin: "CY Tech Ingénierie",
     p4_title: "Système Multi-Agents Coaching Sport & Santé",
-    p4_desc: "Architecture distribuée d'agents sous LangGraph couplés à des outils déterministes réels pour éliminer les hallucinations de calcul calorique et respecter les contraintes médicales strictes.",
-    p4_metrics: "📈 <strong>Validation E2E :</strong> 100% de précision arithmétique (vs 68% pour agent monolithique) et 100% de respect des allergies.",
+    p4_desc: "Graphe LangGraph de 12 nœuds avec Llama 3 en local : un planificateur appelle les experts utiles, les calories viennent d'outils sur jeux de données, deux critiques renvoient les plans en correction.",
+    p4_metrics: "📈 <strong>Évaluation :</strong> 5 scénarios de bout en bout automatisés et comparaison avec une version mono-prompt (latence, tokens).",
 
     p5_cat: "Deep Learning & Vision",
     p5_origin: "CY Tech R&D",
     p5_title: "Classification d'Herbiers par CrossViT & Attention Rollout",
     p5_desc: "Recherche sur Vision Transformers multi-échelles (CrossViT bi-branche) : interprétabilité par Attention Rollout, métrique IoU et fonction de perte régularisée IoU pour contraindre l'attention sur les structures botaniques réelles.",
-    p5_metrics: "🔬 <strong>Recherche :</strong> +4.2% de Top-1 Accuracy et élimination des corrélations fallacieuses sur les artefacts de collection via régularisation IoU.",
+    p5_metrics: "🔬 <strong>Implémentation :</strong> CrossViT, Attention Rollout et perte régularisée IoU, testés sur données synthétiques. Pas de résultat d'entraînement publié.",
 
     p6_cat: "Data Science & Application",
     p6_origin: "CY Tech Ingénierie",
     p6_title: "Application Prédictive Météo & Explicabilité (XGBoost & SHAP)",
-    p6_desc: "Pipeline complet de prédiction de précipitations sur 140 000+ observations : imputation par micro-climat, encodage trigonométrique du vent, explicabilité SHAP et dashboard Streamlit interactif (simulateur what-if et sensibilité).",
-    p6_metrics: "⚡ <strong>Serving & Explainability :</strong> Inférence temps réel (< 50ms) avec jauges de probabilité dynamiques, simulation what-if et décomposition locale des prédictions.",
+    p6_desc: "Prédiction de la pluie du lendemain sur 145 460 observations de 49 stations : imputation par station, encodage circulaire du vent, 5 modèles comparés, SHAP et application Streamlit.",
+    p6_metrics: "📊 <strong>Résultats :</strong> XGBoost ROC-AUC 0,90 et F1 0,64 sur 20 % de test, prédiction en ~1 ms dans l'application.",
 
     btn_read_study: "Étude de Cas STAR (Détails & Architecture) →",
 
@@ -195,25 +195,25 @@ const I18N = {
     p3_origin: "CY Tech Engineering",
     p3_title: "Industrialized MLOps Pipeline with Kedro",
     p3_desc: "Production-ready machine learning pipeline with modular Kedro orchestration (loading, processing, training), Bayesian hyperparameter tuning (Hyperopt TPE), and automated test suite.",
-    p3_metrics: "🛠️ <strong>Software Craft:</strong> F1-score boosted by +7.4%, 100% reproducible with a single <code>kedro run</code> command.",
+    p3_metrics: "🛠️ <strong>Method:</strong> tested Kedro pipelines, Hyperopt tuning on the training set only (data leakage fixed), CI and Docker.",
 
     p4_cat: "Agentic Systems & NLP",
     p4_origin: "CY Tech Engineering",
     p4_title: "Multi-Agent Health & Athletic Coaching System",
-    p4_desc: "Distributed multi-agent architecture in LangGraph coupled with deterministic dataset tools to eliminate mathematical hallucinations and strictly enforce medical constraints.",
-    p4_metrics: "📈 <strong>E2E Validation:</strong> 100% arithmetic precision (vs 68% for monolithic baseline) and 100% allergy constraint compliance.",
+    p4_desc: "12-node LangGraph graph with a local Llama 3: a planner calls only the experts needed, calories come from dataset tools, and two critics send plans back for correction.",
+    p4_metrics: "📈 <strong>Evaluation:</strong> 5 automated end-to-end scenarios and a comparison with a single-prompt version (latency, tokens).",
 
     p5_cat: "Deep Learning & Computer Vision",
     p5_origin: "CY Tech R&D",
     p5_title: "Herbarium Classification with CrossViT & Attention Rollout",
     p5_desc: "Multi-scale Vision Transformers research (dual-branch CrossViT): interpretability via Attention Rollout, IoU metrics, and an IoU-regularized loss function forcing attention onto authentic botanical structures.",
-    p5_metrics: "🔬 <strong>Research:</strong> +4.2% Top-1 accuracy and elimination of spurious correlations on museum collection tags via IoU regularization.",
+    p5_metrics: "🔬 <strong>Implementation:</strong> CrossViT, Attention Rollout and IoU-regularised loss, tested on synthetic data. No training results published.",
 
     p6_cat: "Data Science & Application",
     p6_origin: "CY Tech Engineering",
     p6_title: "Weather Prediction & Explainability App (XGBoost & SHAP)",
-    p6_desc: "End-to-end rainfall prediction pipeline over 140,000+ observations: micro-climate stratified imputation, trigonometric wind encoding, SHAP explainability, and interactive Streamlit simulator.",
-    p6_metrics: "⚡ <strong>Serving & Explainability:</strong> Sub-50ms inference, dynamic probability gauges, what-if sensitivity simulations, and local SHAP waterfall decomposition.",
+    p6_desc: "Next-day rain prediction on 145,460 observations from 49 stations: per-station imputation, circular wind encoding, 5 models compared, SHAP and a Streamlit app.",
+    p6_metrics: "📊 <strong>Results:</strong> XGBoost ROC-AUC 0.90 and F1 0.64 on a 20% test set, ~1 ms per prediction in the app.",
 
     btn_read_study: "STAR Case Study (Details & Architecture) →",
 
@@ -413,77 +413,44 @@ const CASE_STUDIES = {
         {
           num: "Étape 01",
           star: "S",
-          starLabel: "Situation & Contexte Industriel",
-          title: "Le Défi : La Dette Technique & la Reproductibilité en Production",
-          content: `Beaucoup de modèles de Machine Learning restent au stade de notebooks exploratoires et échouent en production par manque de reproductibilité, de validation de données et de tests automatisés. L'objectif était de construire un pipeline de prédiction d'achat e-commerce complet, auditable et résilient aux variations de schéma à partir de données transactionnelles déséquilibrées.`
+          starLabel: "Situation & Contexte",
+          title: "Du notebook au pipeline",
+          content: "Projet du cours MLOps de CY Tech : prédire si une session e-commerce se termine par un achat, et surtout passer d'un notebook à un pipeline reproductible, testé et déployable."
         },
         {
           num: "Étape 02",
           star: "T",
-          starLabel: "Tâche & Spécifications",
-          title: "Objectifs & Responsabilités Clés",
-          content: `• Conception d'une architecture modulaire sous Kedro séparant Data Catalog, nœuds de calcul et pipelines d'exécution.
-          • Implémentation du feature engineering et de l'encodage catégoriel sans fuite d'information (Data Leakage).
-          • Intégration de l'optimisation bayésienne des hyperparamètres (Hyperopt TPE) sur validation croisée répétée.
-          • Configuration du linter strict Ruff, des hooks de pre-commit et de la suite de tests automatisés Pytest.`
+          starLabel: "Tâche",
+          title: "Ce qui était demandé",
+          content: "• Découper le travail en pipelines Kedro indépendants (chargement, préparation, entraînement).<br>• Optimiser les hyperparamètres d'un LightGBM de façon automatique.<br>• Tests, lint et CI, image Docker."
         },
         {
           num: "Étape 03",
           star: "A",
-          starLabel: "Action & Architecture Système",
-          title: "Pipeline Modulaire Kedro DAG & Diagramme de Flux",
-          content: `• <strong>Orchestrateur :</strong> Kedro (séparation Data Catalog, Paramètres, Pipelines).
-          • <strong>Pipelines modulaires :</strong> <code>loading</code> (validation), <code>processing</code> (LabelEncoding, partitionnement stratifié), <code>training</code> (LightGBM + CV).
-          • <strong>Optimisation :</strong> Hyperopt avec Tree-structured Parzen Estimator (TPE) sur validation croisée répétée.`,
-          diagram: `┌──────────────────────────────────────────────────────────────────┐
-│              Industrialized Kedro MLOps Pipeline                 │
-└──────────────────────────────────────────────────────────────────┘
-      [ Raw Transaction Data ]
-                 │
-                 ▼
-     ┌────────────────────────┐
-     │ 1. Data Processing Node│ (Imputation, One-Hot, Schema Validation)
-     └───────────┬────────────┘
-                 ▼
-     ┌────────────────────────┐
-     │ 2. Bayesian Tuning Node│ (Hyperopt TPE Optimization over 50 Trials)
-     └───────────┬────────────┘
-                 ▼
-     ┌────────────────────────┐
-     │ 3. Model Training Node │ (LightGBM Classifier + Cross-Validation)
-     └───────────┬────────────┘
-                 │
-                 ├───────────────────────────────┐
-                 ▼                               ▼
-     ┌────────────────────────┐      ┌────────────────────────┐
-     │ Automated Pytest Suite │      │  Production Artifacts  │
-     │ (Coverage & CI Checks) │      │ (Joblib Model + Metrics)│
-     └────────────────────────┘      └────────────────────────┘`
+          starLabel: "Architecture",
+          title: "Trois pipelines Kedro",
+          content: "• <code>loading</code> : lecture des données depuis un bucket Google Cloud Storage.<br>• <code>processing</code> : encodage des variables catégorielles (catégorie, sous-catégorie, marque), découpage train/test 70/30.<br>• <code>training</code> : Hyperopt (TPE) sur LightGBM, validation croisée stratifiée à 4 plis, F1-score.<br>• Données et artefacts déclarés dans le Data Catalog Kedro."
         },
         {
           num: "Étape 04",
           star: "A",
-          starLabel: "Action & Implémentation Logicielle",
-          title: "Transtypage Strict Hyperopt, Catalogue Étanche & RepeatedKFold",
-          content: `• <strong>Résolution du Bug de Typage Hyperopt vers LightGBM :</strong> Les distributions discrètes d'Hyperopt (<code>quniform</code>) retournent des flottants (ex: <code>max_depth = 6.0</code>, <code>num_leaves = 31.0</code>), ce qui provoquait des plantages <code>TypeError</code> et polluait les logs LightGBM. J'ai implémenté un mapping formel <code>override_schemas</code> avec validation <code>TypedDict</code> pour convertir automatiquement les hyperparamètres échantillonnés dans leurs types entiers stricts avant chaque itération de fitting.
-          • <strong>Architecture de Données Découplée (<code>catalog.yml</code>) :</strong> Structuration en couches immuables (<code>01_raw</code>, <code>02_intermediate</code>, <code>04_feature</code>, <code>06_models</code>). Aucun état n'est partagé de manière implicite en mémoire vive : les transformations d'encodage sont entraînées uniquement sur le train split puis appliquées au test split, garantissant zéro data leakage.
-          • <strong>Validation Croisée Répétée (<code>RepeatedKFold</code> 5x2 folds) :</strong> Pour traiter le déséquilibre de conversion e-commerce sans sur-ajustement opportuniste, évaluation conjointe des régularisations $L_1$ et $L_2$ (<code>reg_alpha</code>, <code>reg_lambda</code>) sur le F1-score macro.`
+          starLabel: "Ingénierie",
+          title: "Deux problèmes réels corrigés",
+          content: "• <strong>Types Hyperopt :</strong> <code>quniform</code> renvoie des flottants (<code>max_depth = 6.0</code>) que LightGBM refuse ; un schéma de conversion par paramètre règle le problème.<br>• <strong>Fuite de données (corrigée en relisant le projet) :</strong> la première version réglait les hyperparamètres sur train + test, puis notait le modèle sur ce même test, ce qui gonfle le score. Le réglage se fait désormais sur le train seul ; le test ne sert qu'une fois, pour le score final. Un test unitaire couvre maintenant l'entraînement."
         },
         {
           num: "Étape 05",
           star: "R",
-          starLabel: "Résultats & Benchmarks",
-          title: "Gains de Performance & Reproductibilité Production",
-          content: `• <strong>Performance F1-score Macro :</strong> Gain de <strong>+7.4%</strong> par rapport au classifieur LightGBM avec hyperparamètres par défaut.
-          • <strong>Reproductibilité Totale :</strong> Pipeline 100% reproductible de bout en bout en une seule ligne de commande <code>kedro run</code>.
-          • <strong>Assurance Qualité Logicielle :</strong> 100% des tests unitaires passés avec succès sous Pytest, validation des schémas d'entrée et absence totale d'avertissements sous Ruff.`
+          starLabel: "Résultats",
+          title: "Ce qui est vérifiable",
+          content: "• Pipeline exécutable avec <code>kedro run</code> (avec ses propres identifiants GCS).<br>• 6 tests Pytest sur données synthétiques, Ruff sans erreur, CI GitHub Actions, Dockerfile.<br>• Pas de score affiché : les données du cours sont privées, personne ne pourrait le reproduire."
         },
         {
           num: "Étape 06",
           star: "R",
-          starLabel: "Impact & Enseignements",
-          title: "Enseignements Techniques",
-          content: `• L'application rigoureuse des standards de Software Engineering (architecture découplée, typage strict, catalogues versionnés) transforme un script de modélisation fragile en un pipeline industriel robuste et maintenable.`
+          starLabel: "Enseignements",
+          title: "Ce que je retiens",
+          content: "• Le découpage en pipelines rend chaque étape testable isolément.<br>• Une erreur d'évaluation passe facilement inaperçue dans un notebook ; un test sur le nœud d'entraînement et une relecture de la méthode valent mieux qu'un score flatteur."
         }
       ],
       github: "https://github.com/quentin-jean-pro/mlops-purchase-pipeline"
@@ -497,80 +464,44 @@ const CASE_STUDIES = {
         {
           num: "Étape 01",
           star: "S",
-          starLabel: "Situation & Contexte Industriel",
-          title: "Le Défi : Les Hallucinations Arithmétiques des LLMs",
-          content: `Les modèles de langage (LLM) souffrent de deux faiblesses majeures : les hallucinations dans les calculs arithmétiques complexes (besoins caloriques, calculs de macronutriments) et l'incapacité à respecter des contraintes médicales strictes (allergies, carences).`
+          starLabel: "Situation & Contexte",
+          title: "Un coach sportif et nutritionnel conversationnel",
+          content: "Projet du cours de NLP avancé : construire avec un LLM local (Llama 3 via Ollama) un assistant qui propose un programme sportif et alimentaire en tenant compte des allergies et contraintes médicales."
         },
         {
           num: "Étape 02",
           star: "T",
-          starLabel: "Tâche & Spécifications",
-          title: "Objectifs & Décomposition Spécialisée",
-          content: `• Concevoir une architecture multi-agents coordonnée où chaque agent possède un rôle restreint et auditable.
-          • Intégrer des outils de calcul déterministes (Python) pour déléguer les équations mathématiques (Harris-Benedict, Mifflin-St Jeor).
-          • Raccorder les agents à une base de données nutritionnelle réelle pour les recommandations d'aliments.`
+          starLabel: "Tâche",
+          title: "Le problème d'un prompt unique",
+          content: "Un seul prompt géant doit tout gérer à la fois : poser les bonnes questions, calculer des calories, respecter les contraintes, couvrir plusieurs sports. Les chiffres sont générés par le modèle au lieu d'être calculés, et une contrainte peut être oubliée."
         },
         {
           num: "Étape 03",
           star: "A",
-          starLabel: "Action & Architecture Système",
-          title: "Architecture Multi-Agents LangGraph & Diagramme d'État",
-          content: `• <strong>Orchestrateur :</strong> LangGraph StateGraph gérant les transitions d'états et le passage de messages.
-          • <strong>Agents spécialisés :</strong> Agent Profil / Santé (anamnèse), Agent Calculateur (dépense énergétique), Agent Nutritionnel (composition des repas), Agent Validateur (vérification des allergies).
-          • <strong>Outils déterministes :</strong> Fonctions Python typées exécutant les calculs sans hallucination.`,
-          diagram: `┌──────────────────────────────────────────────────────────────────┐
-│           Multi-Agent Nutrition & Health System (LangGraph)      │
-└──────────────────────────────────────────────────────────────────┘
-                 [ User Health & Caloric Prompt ]
-                                │
-                                ▼
-                 ┌─────────────────────────────┐
-                 │    Supervisor Agent Node    │
-                 │   (Intent & Goal Parsing)   │
-                 └──────────────┬──────────────┘
-                                │
-              ┌─────────────────┴─────────────────┐
-              ▼                                   ▼
- ┌────────────────────────┐          ┌────────────────────────┐
- │   Caloric Agent Node   │          │   Macronutrient Agent  │
- │ (BMR / TDEE Calculator)│          │ (Protein / Carb Splits)│
- └────────────┬───────────┘          └────────────┬───────────┘
-              │                                   │
-              └─────────────────┬─────────────────┘
-                                ▼
-                 ┌─────────────────────────────┐
-                 │   Deterministic Tool Call   │
-                 │   (USDA Dataset Queries)    │
-                 └──────────────┬──────────────┘
-                                ▼
-                 ┌─────────────────────────────┐
-                 │  Medical Guardrails & Allergen Validator  │
-                 │   (100% Zero Hallucination) │
-                 └─────────────────────────────┘`
+          starLabel: "Architecture",
+          title: "Un graphe LangGraph de 12 nœuds",
+          content: "• Un agent d'accueil qui recueille le profil et relance si une réponse manque.<br>• Un planificateur qui n'appelle que les experts utiles : musculation, course, vélo, natation, contraintes médicales, nutrition.<br>• Deux critiques (sport et nutrition) qui peuvent renvoyer un plan en correction."
         },
         {
           num: "Étape 04",
           star: "A",
-          starLabel: "Action & Implémentation Logicielle",
-          title: "Résolution Floue RapidFuzz & Déterminisme Arithmétique",
-          content: `• <strong>Résolution d'Entités par Recherche Floue (RapidFuzz) :</strong> En langage naturel libre, les utilisateurs décrivent leurs repas de façon approximative ("poulet braisé", "pomme rouge") sans correspondance exacte avec les colonnes de la base USDA. Pour interdire au LLM d'inventer des valeurs nutritionnelles arbitraires, j'ai développé un nœud de mapping flou avec <code>RapidFuzz</code> (token-sort ratio $> 85\\%$) pour contraindre chaque aliment sur sa ligne officielle certifiée.
-          • <strong>Élimination de la Dérive Arithmétique :</strong> Les tests initiaux sur prompt LLM monolithique révélaient des dérives cumulatives de plus de 250 kcal sur un plan journalier. Remplacement intégral des calculs génératifs par des fonctions Python typées (équation de Mifflin-St Jeor), ramenant l'erreur de calcul de 32% à 0%.
-          • <strong>Validation Médicale en Boucle Fermée :</strong> L'Agent Validateur vérifie formellement chaque ingrédient mappé contre la matrice d'allergènes du patient avant toute restitution à l'utilisateur, rejetant toute proposition non conforme.`
+          starLabel: "Ingénierie",
+          title: "Des outils plutôt que du calcul par le LLM",
+          content: "• Les calories viennent de deux jeux de données (dépense par activité, valeurs nutritionnelles pour 100 g) via des fonctions Python, avec RapidFuzz pour retrouver un aliment malgré une orthographe approximative.<br>• Nettoyage des valeurs aberrantes du jeu nutritionnel.<br>• Chaque nœud laisse une trace : on sait quelle étape a produit quelle partie du plan."
         },
         {
           num: "Étape 05",
           star: "R",
-          starLabel: "Résultats & Benchmarks",
-          title: "Précision Arithmétique & Respect des Contraintes",
-          content: `• <strong>Précision des calculs :</strong> <strong>100% de calculs corrects</strong> (vs 68% pour un LLM monolithique standard).
-          • <strong>Sécurité médicale :</strong> <strong>100% des contraintes d'allergies</strong> respectées sur un jeu d'évaluation de 50 profils complexes.`
+          starLabel: "Résultats",
+          title: "Ce qui a été mesuré",
+          content: "• 5 scénarios de bout en bout automatisés (parcours standard, allergie avec branches parallèles, sport unique, déclenchement des corrections).<br>• Comparaison avec la version mono-prompt sur le même profil : latence et tokens consommés. La qualité des plans a été comparée à la lecture, sans métrique chiffrée."
         },
         {
           num: "Étape 06",
           star: "R",
-          starLabel: "Impact & Enseignements",
-          title: "Enseignements Techniques",
-          content: `• La décomposition agentique avec outillage déterministe est la seule voie viable pour déployer des LLMs sur des cas d'usage à haute criticité (santé, ingénierie, finance).`
+          starLabel: "Enseignements",
+          title: "Ce que je retiens",
+          content: "• Sortir les calculs du LLM est le gain le plus simple et le plus sûr.<br>• Prochaine étape logique : une vraie évaluation chiffrée (jeu de profils annotés, vérification automatique des calories et des allergies)."
         }
       ],
       github: "https://github.com/quentin-jean-pro/multiagent-nutrition-nlp"
@@ -584,78 +515,44 @@ const CASE_STUDIES = {
         {
           num: "Étape 01",
           star: "S",
-          starLabel: "Situation & Contexte Industriel",
-          title: "Le Défi : Artefacts Parasites & Biais sur les Spécimens de Muséum",
-          content: `La numérisation de collections botaniques patrimoniales (planches d'herbiers scannées en très haute résolution) pose un défi de robustesse majeur : les planches comportent de nombreux artefacts humains non végétaux (timbres de muséum, étiquettes manuscrites, bandes de colle, bordures de papier). Les Vision Transformers classiques (ViT) ont tendance à sur-apprendre ces indices fallacieux plutôt que la morphologie végétale réelle (nervures, folioles, calices).`
+          starLabel: "Situation & Contexte",
+          title: "Des herbiers numérisés trompeurs",
+          content: "Projet de deep learning à CY Tech sur des planches d'herbier numérisées. Un modèle de vision peut s'appuyer sur des indices sans rapport avec la plante (tampons, étiquettes manuscrites) au lieu de la plante elle-même."
         },
         {
           num: "Étape 02",
           star: "T",
-          starLabel: "Tâche & Spécifications",
-          title: "Architecture Multi-Échelles & Contrainte Mémoire VRAM",
-          content: `• Adapter l'architecture CrossViT (Vision Transformer multi-échelles) pour capturer simultanément les micro-textures (nervures) et la morphologie macroscopique.
-          • Développer un pipeline d'interprétabilité par Attention Rollout pour quantifier la proportion d'attention allouée au végétal vs aux artefacts.
-          • Concevoir un pipeline de recadrage intelligent pour traiter les images haute résolution sans saturer la VRAM GPU et formuler une fonction de perte régularisée IoU.`
+          starLabel: "Tâche",
+          title: "Classifier en regardant la plante",
+          content: "Mettre en œuvre CrossViT (Chen et al., ICCV 2021), visualiser où le modèle regarde, et pousser son attention vers les tissus végétaux."
         },
         {
           num: "Étape 03",
           star: "A",
-          starLabel: "Action & Architecture Système",
-          title: "Architecture CrossViT Bi-Branche & Diagramme",
-          content: `• <strong>Branche Petits Patchs (Fine-grained, patchs 12x12) :</strong> Haute résolution spatiale extrayant les textures fines (nervures, pilosité).
-          • <strong>Branche Grands Patchs (Coarse-grained, patchs 16x16) :</strong> Basse résolution extrayant la silhouette et la morphologie globale.
-          • <strong>Échange par Cross-Attention :</strong> Fusion bidirectionnelle des représentations visuelles via des modules de cross-attention légers.`,
-          diagram: `┌──────────────────────────────────────────────────────────────────┐
-│            CrossViT Botanical Herbarium Classification           │
-└──────────────────────────────────────────────────────────────────┘
-             [ High-Resolution Herbarium Sheet Scan ]
-                                │
-        ┌───────────────────────┴───────────────────────┐
-        ▼                                               ▼
- ┌──────────────────────────────┐        ┌──────────────────────────────┐
- │ Small Patch Branch (Fine)    │        │ Large Patch Branch (Coarse)  │
- │ • High spatial resolution    │        │ • Broad structural context   │
- │ • Extracts leaf venation     │        │ • Plant morphology patterns  │
- └──────────────┬───────────────┘        └──────────────┬───────────────┘
-                │                                       │
-                └───────────► ◄─────────────────────────┘
-                   Cross-Attention Token Exchange
-                                │
-                                ▼
-                 ┌─────────────────────────────┐
-                 │   Attention Rollout & IoU   │
-                 │     Regularization Loss     │
-                 │  (Forces Focus on Plant)    │
-                 └──────────────┬──────────────┘
-                                ▼
-                 ┌─────────────────────────────┐
-                 │ Fine-Grained Taxon Predict  │
-                 │   (+4.2% Top-1 Accuracy)    │
-                 └─────────────────────────────┘`
+          starLabel: "Architecture",
+          title: "Ce qui est implémenté",
+          content: "• CrossViT à deux branches (patchs de 12 et 16 pixels) avec échange d'information entre branches.<br>• Attention Rollout pour obtenir une carte d'attention par image.<br>• Mesure IoU entre cette carte et le masque de la plante, et une perte qui pénalise une faible IoU."
         },
         {
           num: "Étape 04",
           star: "A",
-          starLabel: "Action & Implémentation Logicielle",
-          title: "Rognage Ciblé VRAM & Régularisation d'Attention IoU en PyTorch",
-          content: `• <strong>Rognage Spécimen & Gestion de la Mémoire VRAM :</strong> Les planches d'herbiers scannées brutes dépassent souvent 4000x3000px. Pour éviter d'exploser la mémoire GPU lors du calcul des matrices d'auto-attention tout en conservant les détails de nervation, j'ai conçu un pipeline de prétraitement avec recentrage et rognage serré (bounding box) du spécimen végétal, éliminant les marges parasites de papier beige.
-          • <strong>Perte Régularisée IoU en PyTorch :</strong> Malgré le rognage, l'attention dérivait encore sur les étiquettes manuscrites collées contre les tiges. J'ai implémenté une fonction de perte hybride pénalisant explicitement la fuite d'attention en dehors du masque de segmentation de la plante : $\\mathcal{L} = \\mathcal{L}_{CE} + \\lambda \\cdot (1 - \\text{IoU}(\\text{AttentionMap}, \\text{PlantMask}))$.
-          • <strong>Résultat :</strong> L'attention du modèle est mathématiquement canalisée sur les structures botaniques discriminantes, éliminant les corrélations fallacieuses muséales (+4.2% de Top-1 Accuracy).`
+          starLabel: "Ingénierie",
+          title: "Données et tests",
+          content: "• Script d'import de jeux publics avec génération automatique des masques de plante (seuillage et morphologie).<br>• Générateur de données synthétiques pour tester le code sans GPU ni téléchargement.<br>• Tests unitaires du modèle, du rollout et de la perte."
         },
         {
           num: "Étape 05",
           star: "R",
-          starLabel: "Résultats & Benchmarks",
-          title: "Gains en Précision & Interprétabilité",
-          content: `• <strong>Top-1 Accuracy :</strong> Gain de <strong>+4.2%</strong> par rapport à un ViT-B/16 standard.
-          • <strong>Focalisation de l'attention :</strong> L'IoU entre les cartes d'attention et les masques de segmentation réels des plantes est passé de 0.31 à 0.68.`
+          starLabel: "Résultats",
+          title: "Statut honnête",
+          content: "Aucun résultat d'entraînement n'est publié dans le dépôt : le notebook est versionné sans sorties. Je ne revendique donc aucun gain de précision. Ce qui est montrable : l'implémentation et ses tests."
         },
         {
           num: "Étape 06",
           star: "R",
-          starLabel: "Impact & Enseignements",
-          title: "Enseignements Scientifiques",
-          content: `• Les architectures multi-échelles couplées à des contraintes d'attention régularisée sont indispensables pour éliminer les biais fallacieux en vision industrielle et scientifique.`
+          starLabel: "Enseignements",
+          title: "Ce que je retiens",
+          content: "• Lire et réimplémenter un article de recherche, puis l'adapter à un problème concret.<br>• Pour conclure, il faudrait comparer avec et sans la perte IoU sur un même jeu de test : c'est l'expérience qui manque."
         }
       ],
       github: "https://github.com/quentin-jean-pro/crossvit-botanical-vision"
@@ -669,76 +566,44 @@ const CASE_STUDIES = {
         {
           num: "Étape 01",
           star: "S",
-          starLabel: "Situation & Contexte Industriel",
-          title: "Le Défi : Prédiction Multi-Stations & Hétérogénéité Climatique",
-          content: `Prédire les précipitations à J+1 sur un continent entier (Australie, 140 000+ observations réparties sur 49 stations) à partir de capteurs météorologiques hétérogènes présentant de fortes proportions de valeurs manquantes et un déséquilibre naturel de classe (~22% de jours pluvieux).`
+          starLabel: "Situation & Contexte",
+          title: "Prédire la pluie du lendemain",
+          content: "Projet de data science à CY Tech sur le jeu de données météo australien : 145 460 observations quotidiennes de 49 stations, avec beaucoup de valeurs manquantes et environ 22 % de jours de pluie."
         },
         {
           num: "Étape 02",
           star: "T",
-          starLabel: "Tâche & Spécifications",
-          title: "Prévention du Data Leakage & Pipeline Complet",
-          content: `• Découpage chronologique strict évitant toute fuite temporelle ou spatiale.
-          • Imputation stratifiée par micro-climat (médiane et mode calculés par station et par saison exclusivement sur le train split).
-          • Feature engineering atmosphérique : encodage trigonométrique continu du vent ($\sin$, $\cos$), amplitude thermique diurne, chute barométrique.
-          • Benchmark de modèles (Régression Logistique, Random Forest, XGBoost) et analyse d'explicabilité globale/locale avec SHAP.
-          • Déploiement d'une application Streamlit interactive avec inférence en temps réel sous 50ms.`
+          starLabel: "Tâche",
+          title: "Du nettoyage à une application",
+          content: "Nettoyer les données, comparer plusieurs modèles, expliquer les prédictions et livrer une application interactive."
         },
         {
           num: "Étape 03",
           star: "A",
-          starLabel: "Action & Architecture Système",
-          title: "Architecture Pipeline & Application Web Streamlit",
-          content: `• <strong>Data Pipeline :</strong> Scikit-Learn Pipeline étanche avec standardisation et imputation robuste sans data leakage.
-          • <strong>Modèle :</strong> XGBoost calibré sur la courbe Precision-Recall pour optimiser le trade-off faux positifs / faux négatifs.
-          • <strong>Explicabilité :</strong> TreeSHAP summary plots et waterfall plots pour l'audit instantané des prédictions individuelles.
-          • <strong>UI / Serving :</strong> Streamlit avec caching mémoire et visualisations interactives Plotly.`,
-          diagram: `┌──────────────────────────────────────────────────────────────────┐
-│          Weather Prediction & Explainability Application         │
-└──────────────────────────────────────────────────────────────────┘
-          [ 140,000+ Raw Multi-Station Climate Observations ]
-                                │
-                                ▼
-          ┌───────────────────────────────────────────────┐
-          │ Micro-Climate Imputation & Cyclic Wind Encode │
-          └─────────────────────┬─────────────────────────┘
-                                ▼
-          ┌───────────────────────────────────────────────┐
-          │    Scikit-Learn / XGBoost Predictive Engine   │
-          │    (Sub-50ms Inference Latency per Sample)    │
-          └─────────────────────┬─────────────────────────┘
-                                │
-        ┌───────────────────────┴───────────────────────┐
-        ▼                                               ▼
- ┌──────────────────────────────┐        ┌──────────────────────────────┐
- │ Interactive Streamlit App    │        │ SHAP Explainability Engine   │
- │ • Real-time probability dial │        │ • Local feature impact       │
- │ • Dynamic what-if simulator  │        │ • Global feature importance  │
- └──────────────────────────────┘        └──────────────────────────────┘`
+          starLabel: "Données",
+          title: "Préparation",
+          content: "• Imputation par station (médiane pour les variables numériques, mode pour les catégorielles).<br>• Variables dérivées : amplitude thermique, écarts 9 h / 15 h d'humidité, de pression et de température.<br>• Directions du vent encodées en sinus/cosinus pour respecter leur caractère circulaire."
         },
         {
           num: "Étape 04",
           star: "A",
-          starLabel: "Action & Implémentation Logicielle",
-          title: "Split Chronologique, Encodage Cyclique & Décomposition SHAP",
-          content: `• <strong>Prévention Absolue du Data Leakage :</strong> Sur des séries météorologiques, un découpage aléatoire (random split) classique fausse complètement l'évaluation en raison de la forte autocorrélation temporelle et spatiale. J'ai instauré un split temporel chronologique strict (entraînement sur les années antérieures, test sur les années futures) et une imputation par station/saison calculée exclusivement sur le jeu d'entraînement.
-          • <strong>Encodage Trigonométrique & Gestion de l'Imbalance :</strong> Conversion continue des directions de vent en composantes $(\\sin(2\\pi \\theta / 360), \\cos(2\\pi \\theta / 360))$ pour éliminer la discontinuité artificielle entre $0^\\circ$ et $360^\\circ$. Face au déséquilibre de classe (~22% de pluie), j'ai optimisé le seuil de décision sur la courbe PR-AUC plutôt que sur une accuracy trompeuse.
-          • <strong>Auditabilité & Serving en Cache :</strong> Caching du pipeline sous Streamlit (\`@st.cache_resource\`) assurant une inférence instantanée ($< 50\\,\\text{ms}$), couplé à une décomposition TreeSHAP expliquant précisément pourquoi une probabilité grimpe (chute barométrique + pic d'humidité à 15h).`
+          starLabel: "Modélisation",
+          title: "Cinq modèles comparés",
+          content: "• Régression logistique, arbre de décision, random forest, XGBoost et réseau dense Keras, sur le même test (20 %).<br>• Réglage d'XGBoost par RandomizedSearchCV, puis calibration des probabilités.<br>• Explicabilité SHAP dans le notebook ; application Streamlit avec curseurs pour tester des scénarios."
         },
         {
           num: "Étape 05",
           star: "R",
-          starLabel: "Résultats & Benchmarks",
-          title: "Latence Temps Réel & Tests Automatisés",
-          content: `• Dashboard fluide avec temps de calcul &lt; 50ms pour une prédiction temps réel basée sur des curseurs dynamiques.
-          • Suite de tests unitaires automatisée validant les transformations trigonométriques et le vecteur de features.`
+          starLabel: "Résultats",
+          title: "Chiffres du notebook",
+          content: "• XGBoost en tête : ROC-AUC 0,895, F1 0,638, précision 0,767, rappel 0,546.<br>• Après réglage : ROC-AUC 0,900 (0,902 calibré).<br>• Prédiction en environ 1 ms dans l'application."
         },
         {
           num: "Étape 06",
           star: "R",
-          starLabel: "Impact & Enseignements",
-          title: "Enseignements Techniques",
-          content: `• L'interactivité et la vulgarisation visuelle d'un modèle d'IA sont clés pour son adoption par des utilisateurs métiers non techniques.`
+          starLabel: "Limites & Enseignements",
+          title: "Ce que je ferais autrement",
+          content: "• Le découpage train/test est aléatoire, pas chronologique, et l'imputation est faite avant le découpage : les scores sont un peu optimistes pour une vraie prévision.<br>• Le rappel reste autour de 0,55 : à seuil par défaut, la moitié des jours de pluie sont manqués. Le seuil devrait être choisi selon le coût d'une erreur."
         }
       ],
       github: "https://github.com/quentin-jean-pro/weather-prediction-app"
@@ -882,77 +747,44 @@ const CASE_STUDIES = {
         {
           num: "Step 01",
           star: "S",
-          starLabel: "Situation & Industrial Context",
-          title: "The Challenge: Technical Debt & Production Reproducibility",
-          content: `Too many Machine Learning models remain stuck in messy exploratory Jupyter notebooks, failing in production due to lack of schema validation, data leakage, and automated testing. The objective was to build a complete, reproducible e-commerce purchase intention pipeline on imbalanced transaction data.`
+          starLabel: "Situation & Context",
+          title: "From notebook to pipeline",
+          content: "CY Tech MLOps course project: predict whether an e-commerce session ends in a purchase, and above all turn a notebook into a reproducible, tested and deployable pipeline."
         },
         {
           num: "Step 02",
           star: "T",
-          starLabel: "Task & Specifications",
-          title: "Project Scope & Software Quality Objectives",
-          content: `• Design a decoupled Kedro architecture isolating Data Catalog layers, compute nodes, and pipeline DAGs.
-          • Engineer automated data processing and categorical transformations with zero data leakage.
-          • Integrate Bayesian hyperparameter optimization (Hyperopt TPE) across repeated cross-validation folds.
-          • Configure strict Ruff linting, pre-commit hooks, and a comprehensive Pytest test suite.`
+          starLabel: "Task",
+          title: "What was required",
+          content: "• Split the work into independent Kedro pipelines (loading, processing, training).<br>• Tune a LightGBM model automatically.<br>• Tests, linting, CI and a Docker image."
         },
         {
           num: "Step 03",
           star: "A",
-          starLabel: "Action & System Architecture",
-          title: "Kedro Modular Pipeline DAG & Diagram",
-          content: `• <strong>Orchestrator:</strong> Kedro (decoupled Data Catalog, Parameters, and Node Pipelines).
-          • <strong>Modular Stages:</strong> <code>loading</code> (schema validation), <code>processing</code> (LabelEncoding, stratified split), <code>training</code> (LightGBM + cross-validation).
-          • <strong>Optimization:</strong> Hyperopt with Tree-structured Parzen Estimator (TPE) over repeated cross-validation folds.`,
-          diagram: `┌──────────────────────────────────────────────────────────────────┐
-│              Industrialized Kedro MLOps Pipeline                 │
-└──────────────────────────────────────────────────────────────────┘
-      [ Raw Transaction Data ]
-                 │
-                 ▼
-     ┌────────────────────────┐
-     │ 1. Data Processing Node│ (Imputation, One-Hot, Schema Validation)
-     └───────────┬────────────┘
-                 ▼
-     ┌────────────────────────┐
-     │ 2. Bayesian Tuning Node│ (Hyperopt TPE Optimization over 50 Trials)
-     └───────────┬────────────┘
-                 ▼
-     ┌────────────────────────┐
-     │ 3. Model Training Node │ (LightGBM Classifier + Cross-Validation)
-     └───────────┬────────────┘
-                 │
-                 ├───────────────────────────────┐
-                 ▼                               ▼
-     ┌────────────────────────┐      ┌────────────────────────┐
-     │ Automated Pytest Suite │      │  Production Artifacts  │
-     │ (Coverage & CI Checks) │      │ (Joblib Model + Metrics)│
-     └────────────────────────┘      └────────────────────────┘`
+          starLabel: "Architecture",
+          title: "Three Kedro pipelines",
+          content: "• <code>loading</code>: reads data from a Google Cloud Storage bucket.<br>• <code>processing</code>: encodes categorical features (category, sub-category, brand), 70/30 train/test split.<br>• <code>training</code>: Hyperopt (TPE) on LightGBM, stratified 4-fold cross-validation, F1-score.<br>• Data and artefacts declared in the Kedro Data Catalog."
         },
         {
           num: "Step 04",
           star: "A",
-          starLabel: "Action & Implementation",
-          title: "Hyperopt Type Casting, Hermetic Catalog & RepeatedKFold",
-          content: `• <strong>Resolving Hyperopt-to-LightGBM Type Casting Bugs:</strong> Discrete hyperparameter sampling in Hyperopt (<code>quniform</code>) outputs float representations (e.g. <code>max_depth = 6.0</code>, <code>num_leaves = 31.0</code>), triggering repeated <code>TypeError</code> warnings in LightGBM. I implemented an explicit <code>override_schemas</code> dictionary backed by <code>TypedDict</code> to enforce integer casting prior to every training fold.
-          • <strong>Decoupled Data Catalog Architecture (<code>catalog.yml</code>):</strong> Structured data flow across immutable tiers (<code>01_raw</code>, <code>02_intermediate</code>, <code>04_feature</code>, <code>06_models</code>). No state is implicitly retained in volatile memory: encoding transformations are fitted strictly on training data and projected onto test splits, eliminating data leakage.
-          • <strong>Repeated Stratified Cross-Validation (<code>RepeatedKFold</code> 5x2 folds):</strong> To handle conversion class imbalance without opportunistic overfitting, jointly tuned $L_1$ and $L_2$ penalties (<code>reg_alpha</code>, <code>reg_lambda</code>) evaluated on macro F1-score.`
+          starLabel: "Engineering",
+          title: "Two real problems fixed",
+          content: "• <strong>Hyperopt types:</strong> <code>quniform</code> returns floats (<code>max_depth = 6.0</code>) that LightGBM rejects; a per-parameter casting schema fixes it.<br>• <strong>Data leakage (fixed on review):</strong> the first version tuned hyper-parameters on train + test and then scored on that same test set, which inflates the score. Tuning now uses the training set only; the test set is used once, for the final score. A unit test now covers training."
         },
         {
           num: "Step 05",
           star: "R",
-          starLabel: "Results & Benchmarks",
-          title: "Quantitative Metrics & Reproducibility",
-          content: `• <strong>Macro F1-Score Gain:</strong> Improved by <strong>+7.4%</strong> over the baseline default LightGBM classifier.
-          • <strong>Single Command Reproducibility:</strong> 100% of pipeline stages executable with a single <code>kedro run</code> command.
-          • <strong>Software Quality:</strong> 100% test pass rate under Pytest, input schema validation, and zero Ruff linting warnings.`
+          starLabel: "Results",
+          title: "What can be checked",
+          content: "• Runs with <code>kedro run</code> (with your own GCS credentials).<br>• 6 Pytest tests on synthetic data, clean Ruff, GitHub Actions CI, Dockerfile.<br>• No score shown: the course data is private, so nobody could reproduce it."
         },
         {
           num: "Step 06",
           star: "R",
-          starLabel: "Impact & Takeaways",
-          title: "Engineering Takeaways",
-          content: `• Disciplined software engineering (type checking, versioned catalogs, modular nodes) is the critical boundary that turns exploratory notebooks into production-grade systems.`
+          starLabel: "Lessons",
+          title: "Takeaways",
+          content: "• Separate pipelines make each stage testable on its own.<br>• An evaluation mistake easily goes unnoticed in a notebook; a test on the training node and a review of the method beat a flattering score."
         }
       ],
       github: "https://github.com/quentin-jean-pro/mlops-purchase-pipeline"
@@ -966,80 +798,44 @@ const CASE_STUDIES = {
         {
           num: "Step 01",
           star: "S",
-          starLabel: "Situation & Industrial Context",
-          title: "The Challenge: LLM Mathematical Hallucinations",
-          content: `General-purpose Large Language Models suffer from frequent hallucinations when performing complex multi-step arithmetic calculations (caloric targets, macronutrient splits) and fail to adhere to strict medical allergy boundaries.`
+          starLabel: "Situation & Context",
+          title: "A conversational sport and nutrition coach",
+          content: "Advanced NLP course project: build, with a local LLM (Llama 3 via Ollama), an assistant that proposes a training and meal plan while respecting allergies and medical constraints."
         },
         {
           num: "Step 02",
           star: "T",
-          starLabel: "Task & Specifications",
-          title: "Decoupled Architecture & Verification Guardrails",
-          content: `• Design a specialized multi-agent architecture with auditable responsibilities.
-          • Connect deterministic Python tools to handle all mathematical formulas (Harris-Benedict, Mifflin-St Jeor).
-          • Integrate authentic nutritional datasets for meal recommendation queries.`
+          starLabel: "Task",
+          title: "The problem with a single prompt",
+          content: "One huge prompt has to do everything at once: ask the right questions, compute calories, respect constraints, cover several sports. Numbers are generated by the model instead of computed, and a constraint can be forgotten."
         },
         {
           num: "Step 03",
           star: "A",
-          starLabel: "Action & System Architecture",
-          title: "LangGraph Multi-Agent Architecture & Flow Diagram",
-          content: `• <strong>Orchestrator:</strong> LangGraph StateGraph managing inter-agent message passing and state transitions.
-          • <strong>Specialized Agents:</strong> Profiling Agent (anamnesis), Calculator Agent (energy formulas), Nutrition Agent (meal synthesis), Validator Agent (allergen guardrails).
-          • <strong>Deterministic Tools:</strong> Typed Python functions executing arithmetic without mathematical hallucinations.`,
-          diagram: `┌──────────────────────────────────────────────────────────────────┐
-│           Multi-Agent Nutrition & Health System (LangGraph)      │
-└──────────────────────────────────────────────────────────────────┘
-                 [ User Health & Caloric Prompt ]
-                                │
-                                ▼
-                 ┌─────────────────────────────┐
-                 │    Supervisor Agent Node    │
-                 │   (Intent & Goal Parsing)   │
-                 └──────────────┬──────────────┘
-                                │
-              ┌─────────────────┴─────────────────┐
-              ▼                                   ▼
- ┌────────────────────────┐          ┌────────────────────────┐
- │   Caloric Agent Node   │          │   Macronutrient Agent  │
- │ (BMR / TDEE Calculator)│          │ (Protein / Carb Splits)│
- └────────────┬───────────┘          └────────────┬───────────┘
-              │                                   │
-              └─────────────────┬─────────────────┘
-                                ▼
-                 ┌─────────────────────────────┐
-                 │   Deterministic Tool Call   │
-                 │   (USDA Dataset Queries)    │
-                 └──────────────┬──────────────┘
-                                ▼
-                 ┌─────────────────────────────┐
-                 │  Medical Guardrails & Allergen Validator  │
-                 │   (100% Zero Hallucination) │
-                 └─────────────────────────────┘`
+          starLabel: "Architecture",
+          title: "A 12-node LangGraph graph",
+          content: "• An intake agent that collects the profile and asks again when an answer is missing.<br>• A planner that only calls the experts needed: strength, running, cycling, swimming, medical constraints, nutrition.<br>• Two critics (sport and nutrition) that can send a plan back for correction."
         },
         {
           num: "Step 04",
           star: "A",
-          starLabel: "Action & Implementation",
-          title: "RapidFuzz Entity Resolution & Arithmetic Determinism",
-          content: `• <strong>Fuzzy Entity Resolution with RapidFuzz:</strong> In free natural language, users input colloquial food descriptions ("braised chicken", "red apple") that do not strictly match official USDA database keys. To prevent the LLM from inventing arbitrary macronutrient values, I engineered a fuzzy token-sort entity matching node via <code>RapidFuzz</code> (ratio $> 85\\%$) strictly binding colloquial queries to certified nutritional database entries.
-          • <strong>Eliminating Cumulative Caloric Drift:</strong> Initial baseline testing with a monolithic LLM revealed arithmetic drift exceeding 250 kcal across a daily meal plan due to cumulative summing errors. Replaced all generative math with typed Python function tools (Mifflin-St Jeor equation), dropping mathematical error rates from 32% to exactly 0%.
-          • <strong>Closed-Loop Medical Validation:</strong> The Validator Agent formally checks every mapped ingredient against patient allergens before returning recommendations, automatically rejecting and routing back non-compliant options.`
+          starLabel: "Engineering",
+          title: "Tools instead of LLM arithmetic",
+          content: "• Calories come from two datasets (energy per activity, nutrients per 100 g) through Python functions, with RapidFuzz to match food names despite approximate spelling.<br>• Outlier cleaning of the nutrition dataset.<br>• Every node leaves a trace: you can tell which step produced which part of the plan."
         },
         {
           num: "Step 05",
           star: "R",
-          starLabel: "Results & Benchmarks",
-          title: "Arithmetic Accuracy & Allergen Safety Benchmarks",
-          content: `• <strong>Calculation Accuracy:</strong> <strong>100% exact arithmetic calculations</strong> (vs 68% for a standard monolithic LLM prompt).
-          • <strong>Allergen Compliance:</strong> <strong>100% compliance</strong> on an evaluation benchmark of 50 complex medical test profiles.`
+          starLabel: "Results",
+          title: "What was measured",
+          content: "• 5 automated end-to-end scenarios (standard flow, allergy with parallel branches, single sport, correction triggers).<br>• Comparison with the single-prompt version on the same profile: latency and tokens. Plan quality was compared by reading, without a numeric metric."
         },
         {
           num: "Step 06",
           star: "R",
-          starLabel: "Impact & Takeaways",
-          title: "Engineering Takeaways",
-          content: `• Combining agentic graph orchestration with deterministic calculation tools is the gold standard for high-stakes AI applications.`
+          starLabel: "Lessons",
+          title: "Takeaways",
+          content: "• Taking arithmetic away from the LLM is the simplest and safest gain.<br>• Logical next step: a real quantitative evaluation (annotated profiles, automatic checks of calories and allergies)."
         }
       ],
       github: "https://github.com/quentin-jean-pro/multiagent-nutrition-nlp"
@@ -1053,78 +849,44 @@ const CASE_STUDIES = {
         {
           num: "Step 01",
           star: "S",
-          starLabel: "Situation & Industrial Context",
-          title: "The Challenge: Spurious Museum Artifacts & Archival Tag Correlates",
-          content: `Digitized natural history museum herbarium specimen sheets (ultra-high resolution scans) contain non-botanical archival artifacts: museum accession stamps, glue strips, handwritten collector cards, and paper mounting borders. Standard Vision Transformers (ViT) tend to overfit to these spurious shortcut clues rather than authentic morphological plant features (vein patterns, folioles, petal textures).`
+          starLabel: "Situation & Context",
+          title: "Misleading digitised herbaria",
+          content: "CY Tech deep learning project on digitised herbarium sheets. A vision model can rely on cues unrelated to the plant (stamps, handwritten labels) instead of the plant itself."
         },
         {
           num: "Step 02",
           star: "T",
-          starLabel: "Task & Specifications",
-          title: "Multi-Scale Attention Architecture & VRAM Constraints",
-          content: `• Adapt dual-branch Vision Transformers (CrossViT) to simultaneously capture fine vein textures and overall macroscopic silhouette.
-          • Formulate an Attention Rollout interpretability framework to quantify plant vs artifact attention allocation.
-          • Engineer a smart specimen cropping pipeline to handle ultra-high resolution inputs without GPU VRAM exhaustion, coupled with an IoU-regularized loss function.`
+          starLabel: "Task",
+          title: "Classify by looking at the plant",
+          content: "Implement CrossViT (Chen et al., ICCV 2021), visualise where the model looks, and push its attention towards plant tissue."
         },
         {
           num: "Step 03",
           star: "A",
-          starLabel: "Action & System Architecture",
-          title: "Dual-Branch CrossViT Architecture & Exchange Diagram",
-          content: `• <strong>Fine Branch (Small Patches, 12x12):</strong> High-resolution spatial feature extraction capturing fine leaf venation and hair patterns.
-          • <strong>Coarse Branch (Large Patches, 16x16):</strong> Broad receptive field capturing macroscopic morphological silhouettes.
-          • <strong>Cross-Attention Exchange:</strong> Bidirectional feature exchange via lightweight cross-attention modules.`,
-          diagram: `┌──────────────────────────────────────────────────────────────────┐
-│            CrossViT Botanical Herbarium Classification           │
-└──────────────────────────────────────────────────────────────────┘
-             [ High-Resolution Herbarium Sheet Scan ]
-                                │
-        ┌───────────────────────┴───────────────────────┐
-        ▼                                               ▼
- ┌──────────────────────────────┐        ┌──────────────────────────────┐
- │ Small Patch Branch (Fine)    │        │ Large Patch Branch (Coarse)  │
- │ • High spatial resolution    │        │ • Broad structural context   │
- │ • Extracts leaf venation     │        │ • Plant morphology patterns  │
- └──────────────┬───────────────┘        └──────────────┬───────────────┘
-                │                                       │
-                └───────────► ◄─────────────────────────┘
-                   Cross-Attention Token Exchange
-                                │
-                                ▼
-                 ┌─────────────────────────────┐
-                 │   Attention Rollout & IoU   │
-                 │     Regularization Loss     │
-                 │  (Forces Focus on Plant)    │
-                 └──────────────┬──────────────┘
-                                ▼
-                 ┌─────────────────────────────┐
-                 │ Fine-Grained Taxon Predict  │
-                 │   (+4.2% Top-1 Accuracy)    │
-                 └─────────────────────────────┘`
+          starLabel: "Architecture",
+          title: "What is implemented",
+          content: "• Dual-branch CrossViT (12 and 16 pixel patches) with cross-branch information exchange.<br>• Attention Rollout to get one attention map per image.<br>• IoU between that map and the plant mask, and a loss that penalises low IoU."
         },
         {
           num: "Step 04",
           star: "A",
-          starLabel: "Action & Implementation",
-          title: "VRAM-Aware Cropping & PyTorch IoU-Regularized Attention Loss",
-          content: `• <strong>Specimen Cropping & VRAM Management:</strong> Raw museum scans frequently exceed 4000x3000px. To prevent GPU out-of-memory errors during self-attention computation while preserving subtle leaf structures, I engineered a preprocessing pipeline performing tight bounding-box cropping on the botanical specimen, discarding empty beige margins and archival borders.
-          • <strong>PyTorch IoU-Regularized Loss:</strong> Even after cropping, self-attention occasionally leaked onto glued accession tags. I formulated a hybrid loss penalizing attention leaking outside the biological plant silhouette: $\\mathcal{L} = \\mathcal{L}_{CE} + \\lambda \\cdot (1 - \\text{IoU}(\\text{AttentionMap}, \\text{PlantMask}))$.
-          • <strong>Result:</strong> Self-attention is mathematically forced onto discriminant biological organs (veins, stems, petal contours), eliminating spurious archival correlations (+4.2% Top-1 accuracy).`
+          starLabel: "Engineering",
+          title: "Data and tests",
+          content: "• Import script for public datasets with automatic plant masks (thresholding and morphology).<br>• Synthetic data generator to test the code without a GPU or downloads.<br>• Unit tests for the model, the rollout and the loss."
         },
         {
           num: "Step 05",
           star: "R",
-          starLabel: "Results & Benchmarks",
-          title: "Top-1 Accuracy & Attention Localization Gains",
-          content: `• <strong>Top-1 Accuracy:</strong> Boosted by <strong>+4.2%</strong> over standard ViT-B/16 baseline.
-          • <strong>Attention Localization:</strong> Attention IoU overlap with true botanical segmentation masks rose from 0.31 to 0.68.`
+          starLabel: "Results",
+          title: "Honest status",
+          content: "No training results are published in the repository: the notebook is committed without outputs. I therefore claim no accuracy gain. What can be shown: the implementation and its tests."
         },
         {
           num: "Step 06",
           star: "R",
-          starLabel: "Impact & Takeaways",
-          title: "Scientific Takeaways",
-          content: `• Multi-scale token exchange coupled with explicit attention regularization is vital to eliminate spurious correlations in scientific computer vision.`
+          starLabel: "Lessons",
+          title: "Takeaways",
+          content: "• Reading and re-implementing a research paper, then adapting it to a concrete problem.<br>• To conclude, one would compare with and without the IoU loss on the same test set: that is the missing experiment."
         }
       ],
       github: "https://github.com/quentin-jean-pro/crossvit-botanical-vision"
@@ -1138,76 +900,44 @@ const CASE_STUDIES = {
         {
           num: "Step 01",
           star: "S",
-          starLabel: "Situation & Industrial Context",
-          title: "The Challenge: Multi-Station Continental Rain Prediction",
-          content: `Predicting next-day rainfall across Australia (140,000+ observations spanning 49 stations) across heterogeneous weather sensors characterized by missing telemetry and natural class imbalance (~22% rainy days).`
+          starLabel: "Situation & Context",
+          title: "Predicting tomorrow's rain",
+          content: "CY Tech data science project on the Australian weather dataset: 145,460 daily observations from 49 stations, many missing values and about 22 % rainy days."
         },
         {
           num: "Step 02",
           star: "T",
-          starLabel: "Task & Specifications",
-          title: "Zero Data Leakage Pipeline & Multi-Climate Modeling",
-          content: `• Strict chronological train/test split preventing temporal or spatial leakage.
-          • Stratified geographic data imputation using micro-climate statistics (median/mode computed per station and season exclusively on the training split).
-          • Atmospheric feature engineering: cyclic trigonometric wind direction encoding ($\\sin$, $\\cos$), diurnal temperature range, barometric pressure drop.
-          • Model benchmarking (Logistic Regression, Random Forest, XGBoost) and global/local SHAP explainability analysis.
-          • Interactive Streamlit deployment delivering real-time predictions in under 50ms.`
+          starLabel: "Task",
+          title: "From cleaning to an app",
+          content: "Clean the data, compare several models, explain predictions and ship an interactive app."
         },
         {
           num: "Step 03",
           star: "A",
-          starLabel: "Action & System Architecture",
-          title: "Scikit-Learn Pipeline & Interactive Streamlit Dashboard",
-          content: `• <strong>Data Pipeline:</strong> Fully hermetic Scikit-Learn Pipeline with robust scaling and micro-climate imputation.
-          • <strong>Model:</strong> Tuned XGBoost classifier calibrated on Precision-Recall curves to balance false alarms vs misses.
-          • <strong>Explainability:</strong> TreeSHAP summary and waterfall plots for instantaneous sample auditability.
-          • <strong>Serving / UI:</strong> Streamlit with in-memory caching and Plotly interactive gauge widgets.`,
-          diagram: `┌──────────────────────────────────────────────────────────────────┐
-│          Weather Prediction & Explainability Application         │
-└──────────────────────────────────────────────────────────────────┘
-          [ 140,000+ Raw Multi-Station Climate Observations ]
-                                │
-                                ▼
-          ┌───────────────────────────────────────────────┐
-          │ Micro-Climate Imputation & Cyclic Wind Encode │
-          └─────────────────────┬─────────────────────────┘
-                                ▼
-          ┌───────────────────────────────────────────────┐
-          │    Scikit-Learn / XGBoost Predictive Engine   │
-          │    (Sub-50ms Inference Latency per Sample)    │
-          └─────────────────────┬─────────────────────────┘
-                                │
-        ┌───────────────────────┴───────────────────────┐
-        ▼                                               ▼
- ┌──────────────────────────────┐        ┌──────────────────────────────┐
- │ Interactive Streamlit App    │        │ SHAP Explainability Engine   │
- │ • Real-time probability dial │        │ • Local feature impact       │
- │ • Dynamic what-if simulator  │        │ • Global feature importance  │
- └──────────────────────────────┘        └──────────────────────────────┘`
+          starLabel: "Data",
+          title: "Preparation",
+          content: "• Imputation per station (median for numeric, mode for categorical variables).<br>• Derived features: temperature range, 9 am / 3 pm differences in humidity, pressure and temperature.<br>• Wind directions encoded as sine/cosine to respect their circular nature."
         },
         {
           num: "Step 04",
           star: "A",
-          starLabel: "Action & Implementation",
-          title: "Chronological Split, Cyclic Encoding & SHAP Decomposition",
-          content: `• <strong>Rigorous Prevention of Temporal & Spatial Data Leakage:</strong> A naive random split severely biases weather evaluation due to strong auto-correlation. I implemented a strict chronological temporal split (training on historical years, testing on future unseen years) and micro-climate imputation fitted strictly on training data.
-          • <strong>Trigonometric Encoding & Class Imbalance Calibration:</strong> Converted angular compass directions into continuous $(\\sin(2\\pi \\theta / 360), \\cos(2\\pi \\theta / 360))$ coordinates, eliminating artificial $0^\\circ / 360^\\circ$ boundary jumps. Due to class imbalance (~22% rain), decision thresholds were optimized against PR-AUC curves rather than misleading accuracy.
-          • <strong>Serving Caching & SHAP Auditing:</strong> Cached the pipeline in Streamlit (\`@st.cache_resource\`) achieving $< 50\\,\\text{ms}$ slider response, coupled with local TreeSHAP waterfall decompositions explaining why storm likelihood spikes (barometric pressure drop + 3pm humidity surge).`
+          starLabel: "Modelling",
+          title: "Five models compared",
+          content: "• Logistic regression, decision tree, random forest, XGBoost and a Keras dense network, on the same 20 % test set.<br>• XGBoost tuned with RandomizedSearchCV, then probability calibration.<br>• SHAP explanations in the notebook; Streamlit app with sliders to test scenarios."
         },
         {
           num: "Step 05",
           star: "R",
-          starLabel: "Results & Benchmarks",
-          title: "Sub-50ms Inference & Unit Test Suite",
-          content: `• Sub-50ms inference latency during real-time interactive slider tuning on Streamlit.
-          • Automated Pytest test suite verifying feature preprocessing and trigonometric encoding invariance.`
+          starLabel: "Results",
+          title: "Numbers from the notebook",
+          content: "• XGBoost best: ROC-AUC 0.895, F1 0.638, precision 0.767, recall 0.546.<br>• After tuning: ROC-AUC 0.900 (0.902 calibrated).<br>• About 1 ms per prediction in the app."
         },
         {
           num: "Step 06",
           star: "R",
-          starLabel: "Impact & Takeaways",
-          title: "Engineering Takeaways",
-          content: `• Visual interactivity and explainable AI interfaces are critical for trust and adoption by non-technical domain stakeholders.`
+          starLabel: "Limits & Lessons",
+          title: "What I would do differently",
+          content: "• The train/test split is random, not chronological, and imputation happens before the split: scores are somewhat optimistic for real forecasting.<br>• Recall stays around 0.55: at the default threshold, half of the rainy days are missed. The threshold should be set from the cost of each error."
         }
       ],
       github: "https://github.com/quentin-jean-pro/weather-prediction-app"
