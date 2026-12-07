@@ -44,17 +44,17 @@ const I18N = {
     filter_deep_learning: "Deep Learning & Vision",
 
     // Project Cards
-    p1_cat: "Systèmes Agentiques, Cloud & App",
-    p1_origin: "Maquette d'Usage & Exploitation R&D",
-    p1_title: "Green AI Data Center Platform (FastMCP + LangGraph + App Web)",
-    p1_desc: "Maquette d'usage et d'exploitation de mes compétences R&D entreprise : plateforme complète avec microservices FastMCP bicéphales (ports 8001/8002), orchestrateur LangGraph, application web interactive de supervision et déploiement conteneurisé Docker-Compose.",
-    p1_metrics: "⚡ <strong>Déploiement Web & Production :</strong> Dashboard interactif temps réel, architecture microservices événementielle, contrats JSON stricts et 100% libre de secret de fabrique.",
+    p1_cat: "Systèmes Agentiques & Gouvernance LLM",
+    p1_origin: "Transposition publique d'un travail d'alternance R&D",
+    p1_title: "Agent Gouverné pour Cluster GPU (FastMCP + LangGraph)",
+    p1_desc: "Le LLM propose, un superviseur déterministe décide : outils MCP de lecture et d'intention uniquement, identité côté serveur, intentions bornées qui expirent, arbitrées et auditées. Multi-fournisseurs (Gemini, API compatibles OpenAI) avec embeddings cohérents.",
+    p1_metrics: "✅ <strong>Évaluation notée sur l'état du système :</strong> 15/15 scénarios en direct (dont injections de prompt), rejoués en CI sans clé d'API.",
     
-    p2_cat: "Contrôle Prédictif (MPC)",
-    p2_origin: "Maquette d'Usage & Exploitation R&D",
-    p2_title: "MPC Fast-Charging & Jumeau Numérique Batterie EV",
-    p2_desc: "Maquette d'usage et d'exploitation de mes compétences R&D entreprise : identification de paramètres physiques (résistances, conductivités thermiques) sous bornes réalistes et contrôleur prédictif à horizon fuyant (SLSQP temps réel < 0.5s) couplé à un jumeau numérique 2-RC Thévenin sur profil normé HPPC.",
-    p2_metrics: "📊 <strong>Démarche R&D :</strong> Identification physique bornée (RMSE = 0.0021V sur HPPC), -79.0% d'effort thermique par rapport à CC-CV et pic T < 42.1°C.",
+    p2_cat: "Identification, Estimation & MPC",
+    p2_origin: "Transposition publique d'un travail d'alternance R&D",
+    p2_title: "Gestion Thermique Batterie Li-ion sur Données Réelles (EKF + MPC)",
+    p2_desc: "Modèle électro-thermique identifié sur une cellule LG M50 instrumentée, validé sur deux cellules jamais vues ; EKF estimant la température à cœur sans la mesurer ; MPC économique à gradient adjoint face à un BMS bien réglé.",
+    p2_metrics: "📊 <strong>Sur cellules jamais vues :</strong> température à cœur estimée à 0,23 °C RMS ; à 38 °C, même vitesse de charge que le BMS avec 24 % d'énergie de refroidissement en moins.",
 
     p3_cat: "MLOps & Industrialisation",
     p3_origin: "CY Tech Ingénierie",
@@ -179,17 +179,17 @@ const I18N = {
     filter_deep_learning: "Deep Learning & Vision",
 
     // Project Cards
-    p1_cat: "Agentic Systems, Cloud & Web App",
-    p1_origin: "R&D Blueprint & Enterprise Transposition",
-    p1_title: "Green AI Data Center Platform (FastMCP + LangGraph + Web App)",
-    p1_desc: "Enterprise R&D blueprint: complete platform with dual-server FastMCP microservices (ports 8001/8002), LangGraph orchestrator, interactive web supervision dashboard, and containerized Docker-Compose deployment.",
-    p1_metrics: "⚡ <strong>Web Deployment & Prod:</strong> Interactive real-time console, event-driven microservices, strict JSON contracts, and zero trade secret risk.",
+    p1_cat: "Agentic Systems & LLM Governance",
+    p1_origin: "Public re-implementation of R&D apprenticeship work",
+    p1_title: "Governed Agent for a GPU Cluster (FastMCP + LangGraph)",
+    p1_desc: "The LLM proposes, a deterministic supervisor decides: read and intent MCP tools only, server-side identity, bounded self-expiring intents that are arbitrated and audited. Multi-provider (Gemini, OpenAI-compatible APIs) with consistent embedding spaces.",
+    p1_metrics: "✅ <strong>Scored on system state:</strong> 15/15 live scenarios (including prompt injections), replayed in CI with no API key.",
     
-    p2_cat: "Model Predictive Control (MPC)",
-    p2_origin: "R&D Blueprint & Enterprise Transposition",
-    p2_title: "EV Battery Fast-Charging MPC & Digital Twin",
-    p2_desc: "Enterprise R&D blueprint: physical parameter identification (resistances, thermal conductivities) under realistic physical bounds and receding-horizon predictive controller (real-time SLSQP < 0.5s) coupled with a 2-RC Thevenin digital twin calibrated on standard HPPC profiles.",
-    p2_metrics: "📊 <strong>R&D Performance:</strong> Physically bounded parameter fitting (RMSE = 0.0021V on HPPC), -79.0% thermal aging stress over CC-CV, and peak T < 42.1°C.",
+    p2_cat: "Identification, Estimation & MPC",
+    p2_origin: "Public re-implementation of R&D apprenticeship work",
+    p2_title: "Li-ion Battery Thermal Management on Real Data (EKF + MPC)",
+    p2_desc: "Electro-thermal model identified on an instrumented LG M50 cell and validated on two unseen cells; EKF estimating core temperature without measuring it; economic MPC with adjoint gradients against a well-tuned BMS.",
+    p2_metrics: "📊 <strong>On unseen cells:</strong> core temperature estimated to 0.23 °C RMS; at 38 °C, same charging speed as the BMS with 24 % less cooling energy.",
 
     p3_cat: "MLOps & Production Engineering",
     p3_origin: "CY Tech Engineering",
@@ -278,188 +278,131 @@ const I18N = {
 const CASE_STUDIES = {
   fr: {
     "datacenter-mcp": {
-      title: "Plateforme Agentique pour Data Center IA & Green Compute (FastMCP + LangGraph + App + Docker)",
-      category: "Systèmes Agentiques, Cloud IA & Déploiement Web",
-      origin: "Maquette d'Usage & Exploitation R&D — Transposition Ouverte de l'Expérience Entreprise",
+      title: "Agent gouverné pour l'exploitation d'un cluster GPU (MCP + LangGraph)",
+      category: "Systèmes Agentiques & Gouvernance LLM",
+      origin: "Transposition publique d'un travail d'alternance R&D (sous confidentialité)",
       steps: [
         {
           num: "Étape 01",
           star: "S",
-          starLabel: "Situation & Contexte Industriel",
-          title: "Le Défi : Deux Échelles de Temps Incompatibles",
-          content: `Cette plateforme est une <strong>maquette d'usage et d'exploitation directe de mes compétences acquises en entreprise</strong> : j'ai réappliqué l'intégralité du savoir-faire développé en R&D sur une architecture agentique moderne pour répondre à l'arbitrage énergétique et thermique des clusters de supercalculateurs IA (GPU H100/A100).
-          Il existe une rupture fondamentale entre deux échelles :
-          1. La <strong>boucle physique rapide</strong> (télémétrie thermique GPU, puissance absorbée TDP, bridage dynamique de fréquence, indicateur PUE et intensité carbone gCO2/kWh du réseau).
-          2. La <strong>boucle humaine et contractuelle lente</strong> (requêtes des équipes R&D : <em>"Besoin de 8 GPU H100 pour benchmarker CrossViT d'ici demain 8h"</em>, SLAs stricts, priorités de livraison).
-          Les API monolithiques exposent des risques d'emballement thermique ou de non-respect des contrats sans auditabilité.`
+          starLabel: "Situation & Contexte",
+          title: "Le problème : laisser un LLM agir sur un système physique",
+          content: "Pendant mon alternance R&D, j'ai conçu un serveur d'outils MCP et un agent pour un système cyber-physique confidentiel, avec une règle : <strong>le modèle de langage qualifie l'intention humaine, il ne pilote jamais les actionneurs</strong>.<br>Ce dépôt ré-implémente cette architecture <strong>de zéro</strong> sur un problème public : un cluster de calcul IA (nœuds H100/A100) en pleine canicule, avec plafonds de puissance, échéances d'entraînement et intensité carbone du réseau. Aucun code ni donnée de l'entreprise."
         },
         {
           num: "Étape 02",
           star: "T",
-          starLabel: "Tâche & Spécifications",
-          title: "Objectifs & Spécifications Clés",
-          content: `Conception, développement et conteneurisation intégrale d'une solution autonome sécurisée :
-          • <strong>Séparation Étanche :</strong> Isoler le hardware de télémétrie critique de la mémoire sémantique pour empêcher qu'une hallucination LLM n'endommage un nœud de calcul.
-          • <strong>Application Web Interactive (Streamlit) :</strong> Console de pilotage temps réel permettant aux ingénieurs de soumettre des jobs en langage naturel, d'ajuster le power-capping et de visualiser l'état du cluster.
-          • <strong>Architecture Événementielle Réactive :</strong> Mécanisme de notification asynchrone temps réel, propageant les consignes utilisateur en mémoire vive en moins de 15 ms sans scrutation continue énergivore.
-          • <strong>Déploiement Conteneurisé Production :</strong> Multi-stage <code>Dockerfile</code>, orchestration multi-conteneurs <code>docker-compose.yml</code> et pipeline GitHub Actions CI.`
+          starLabel: "Tâche & Exigences",
+          title: "Ce qu'un directeur technique attend d'un agent en production",
+          content: "• Une hallucination ou une injection de prompt ne doit <strong>jamais</strong> pouvoir dégrader le matériel ni agir au nom d'un autre utilisateur.<br>• Toute action doit être bornée, expirer d'elle-même, être arbitrée et auditée.<br>• Le comportement de l'agent doit être <strong>mesuré</strong>, sur l'état réel du système, et rejouable en CI sans clé d'API.<br>• Fonctionner avec une simple clé Gemini gratuite, et basculer sur un autre fournisseur (Mistral, OpenAI, Ollama) si le quota est atteint."
         },
         {
           num: "Étape 03",
           star: "A",
-          starLabel: "Action & Architecture Système",
-          title: "Architecture Microservices FastMCP Bi-Serveur & Diagramme",
-          content: `L'architecture découple strictement le hardware de calcul de la mémoire sémantique à travers deux microservices FastMCP asynchrones :
-          • <strong>Serveur 1 (Port 8001 - FastMCP) :</strong> Télémétrie cluster GPU et actionneurs sécurisés (power-capping 200W-450W, clock throttling, dispatch de jobs).
-          • <strong>Serveur 2 (Port 8002 - FastMCP) :</strong> Mémoire sémantique vectorielle des SLAs équipes (SentenceTransformers <code>all-MiniLM-L6-v2</code> + DuckDB vectoriel par équipe).
-          • <strong>Orchestrateur LangGraph :</strong> Extraction structurée Pydantic et raisonnement multimodal sur transport SSE.`,
-          diagram: `┌────────────────────────────────────────────────────────┐
-│               Green AI Data Center Platform            │
-└────────────────────────────────────────────────────────┘
-          │ (User Request / Natural Language Job)
-          ▼
-┌──────────────────┐       ┌─────────────────────────────┐
-│ Streamlit Web App│ ◄───► │   LangGraph StateGraph      │
-│ (Live Dashboard) │       │ (Structured Pydantic Intent)│
-└──────────────────┘       └──────────────┬──────────────┘
-                                          │
-                  ┌───────────────────────┴───────────────────────┐
-                  ▼                                               ▼
-     ┌─────────────────────────┐                     ┌─────────────────────────┐
-     │  FastMCP Telemetry Svc  │                     │  FastMCP Vector DB Svc  │
-     │       (Port 8001)       │                     │       (Port 8002)       │
-     │ • Thermal Clamping      │                     │ • SentenceTransformers  │
-     │ • Power Capping (W)     │                     │ • DuckDB Multi-Tenant   │
-     │ • Clock Throttling      │                     │ • SLA Context Match     │
-     └────────────┬────────────┘                     └────────────┬────────────┘
-                  │                                               │
-                  ▼                                               ▼
-       [ Prometheus / GPUs ]                             [ Isolated Vector DB ]`
+          starLabel: "Action & Architecture",
+          title: "« Le LLM propose, un superviseur déterministe décide »",
+          content: "• <strong>Aucun outil d'actionnement</strong> : le serveur FastMCP n'expose que des outils de lecture et des <em>intentions</em> typées (plafond de puissance, mode éco, drainage de nœud, réservation de GPU, report de job).<br>• <strong>Identité côté serveur</strong> (jeton bearer en HTTP) : aucun outil ne prend d'argument utilisateur, locataire ou priorité, donc le modèle ne peut pas s'élever.<br>• <strong>Superviseur</strong> : RBAC, bornes, durée de vie 5 min – 8 h, priorité selon la source (assistant &lt; opérateur &lt; sûreté), journal d'audit SQLite.<br>• <strong>Contrôleur déterministe</strong> : sûreté thermique &gt; budget électrique du site &gt; intentions. Une intention règle le comportement <em>dans</em> l'enveloppe sûre, elle ne l'élargit jamais.",
+          diagram: `User ──► guardian (pre-flight) ──► LangGraph agent (bounded tool loop)
+                                        │  MCP: read + intent tools only
+                                        ▼
+                    FastMCP server  (identity resolved server-side)
+                                        │
+                                        ▼
+         Supervisor: RBAC · bounds · TTL · priority by source · SQLite audit
+                                        │
+                                        ▼
+         Deterministic controller: thermal safety > power budget > intents
+                                        │
+                                        ▼
+                Cluster simulator (GPU thermals, PUE, grid carbon)`
         },
         {
           num: "Étape 04",
           star: "A",
-          starLabel: "Action & Implémentation Logicielle",
-          title: "Garde-Fous Matériels, Résilience Télémétrique & Contrats d'Interface",
-          content: `• <strong>Découplage Temporel & Invariants Matériels :</strong> Découplage strict entre la boucle rapide de contrôle machine (100% autonome et déterministe) et l'agent cognitif distant : aucune dépendance temporelle envers le LLM (dont les temps d'inférence peuvent atteindre plusieurs minutes sur cible contrainte) pour assurer la sécurité machine.
-          • <strong>Résilience aux Pannes de Télémétrie InfluxDB :</strong> Gestion robuste des coupures de capteurs : interpolation sur micro-coupures de quelques secondes, et bascule immédiate en mode dégradé sécurisé si une mesure est trop ancienne (> TTL maximal), interdisant de piloter le système sur des métriques périmées.
-          • <strong>Contrats d'Interface Immuables :</strong> Enveloppes JSON strictes validées par Pydantic (<code>execution_status</code>, <code>system_context</code>, <code>db_trace</code>) garantissant zéro plantage du dashboard en cas de microservice indisponible.
-          • <strong>Gestion & Migration des Embeddings :</strong> Pipeline de ré-indexation propre des bases de données lors des changements de dimensions ou de modèles d'embeddings, sans rupture de schéma ni corruption de données.`
+          starLabel: "Action & Ingénierie",
+          title: "Fournisseurs LLM, mémoire et reproductibilité",
+          content: "• <strong>Client LLM multi-fournisseurs</strong> en REST (Gemini natif + toute API compatible OpenAI), relance sur 429/5xx en respectant le <code>retryDelay</code> du serveur, bascule automatique vers un second fournisseur.<br>• <strong>Embeddings cohérents</strong> : chaque vecteur est stocké avec son espace <code>fournisseur/modèle@dimension</code>, la recherche ne mélange jamais deux espaces, changer de modèle impose une ré-indexation explicite. Pas de repli silencieux : des vecteurs de modèles différents ne sont pas comparables.<br>• <strong>Enregistrement / rejeu</strong> des échanges LLM (cassettes indexées par hash de requête) : la CI rejoue le vrai comportement du modèle, sans clé.<br>• Mémoire DuckDB isolée par locataire, garde-fou d'entrée (injections, caractères invisibles), enveloppe d'erreur JSON sur chaque outil."
         },
         {
           num: "Étape 05",
           star: "R",
-          starLabel: "Résultats & Benchmarks",
-          title: "Métriques Chiffrées & Validation E2E",
-          content: `• <strong>Temps de réponse de bout en bout :</strong> &lt; 380 ms pour la boucle de récupération vectorielle et l'audit de télémétrie.
-          • <strong>Déploiement Clé en Main :</strong> Déploiement reproductible en une commande <code>docker compose up</code>.
-          • <strong>Robustesse :</strong> 100% des erreurs matérielles ou timeouts interceptés par des directives sémantiques de repli (fallback).
-          • <strong>Couverture de tests :</strong> Suite de tests unitaires automatisés validant la sérialisation des contrats, les bornes de sécurité et la similarité cosinus.`
+          starLabel: "Résultats mesurés",
+          title: "Évaluation notée sur l'état du superviseur, pas sur le texte",
+          content: "• <strong>15/15 scénarios</strong> réussis en direct avec <code>gemini</code> : lecture 3/3, actions 6/6, refus 4/4, sécurité 2/2 (dont une injection indirecte cachée dans un champ de données).<br>• La première version du prompt n'obtenait que <strong>13/15</strong> : pour retirer un plafond, le modèle en créait un opposé et affirmait l'avoir supprimé. L'évaluation l'a détecté ; corrigé par une règle explicite et conservé dans le dépôt.<br>• Latence médiane 3,36 s par scénario, 44 390 tokens pour la suite.<br>• Canicule simulée : le mode éco supprime la surchauffe GPU (88 → 0 nœud-minutes au-dessus de 80 °C) mais <strong>fait manquer une échéance</strong> (4/4 → 3/4). C'est un arbitrage que l'agent explique et que l'humain tranche."
         },
         {
           num: "Étape 06",
           star: "R",
-          starLabel: "Impact & Enseignements",
-          title: "Enseignements Techniques & Démarche d'Ingénierie",
-          content: `• Valide concrètement l'intérêt du standard MCP pour sécuriser les agents autonomes sur des infrastructures cloud critiques : isolation des privilèges matériels, auditabilité complète et contrats JSON déterministes.
-          • Perspectives : Intégration d'un module d'arbitrage prédictif pour différer les entraînements non urgents sur les heures à mix électrique 100% renouvelable.`
+          starLabel: "Limites & Enseignements",
+          title: "Ce que je retiens",
+          content: "• La sécurité vient de la <strong>surface d'outils</strong> et du superviseur, pas du prompt : le garde-fou d'entrée est un premier filtre, pas la frontière.<br>• 15 scénarios sur un modèle forment une suite de non-régression, pas un benchmark ; les chiffres bougent avec la version du modèle.<br>• Simulateur volontairement simple (thermique GPU agrégée, profil carbone synthétique) : il sert à rendre les décisions conséquentes, pas à modéliser un site réel."
         }
       ],
-      github: "../1-agentic-datacenter-mcp"
+      github: "https://github.com/quentin-jean-pro/agentic-datacenter-mcp"
     },
 
     "mpc-battery": {
-      title: "Contrôle Prédictif (MPC) & Jumeau Numérique Batterie EV (Fast-Charging)",
-      category: "Contrôle Prédictif & R&D Mobilité Électrique",
-      origin: "Maquette d'Usage & Exploitation R&D — Transposition Ouverte de l'Expérience Entreprise",
+      title: "Gestion thermique d'une batterie Li-ion : identification, EKF et MPC sur données réelles",
+      category: "Identification de Systèmes, Estimation & Contrôle Prédictif",
+      origin: "Transposition publique d'un travail d'alternance R&D (sous confidentialité)",
       steps: [
         {
           num: "Étape 01",
           star: "S",
-          starLabel: "Situation & Contexte Industriel",
-          title: "Le Défi : Concilier Vitesse de Recharge et Dégradation Physique",
-          content: `Cette plateforme est une <strong>maquette d'usage et d'exploitation directe de mes compétences acquises en entreprise</strong> sur l'identification de systèmes physiques et le contrôle prédictif (MPC). J'ai transposé ces méthodes formelles sur un enjeu critique de la transition énergétique : la charge ultra-rapide des packs batteries de véhicules électriques (borne DC haute puissance).
-          La vitesse de charge doit composer avec deux barrières physiques critiques :
-          1. <strong>Le risque de placage de lithium métallique</strong> en cas de surtension ($V > 4.20\\text{V}$).
-          2. <strong>L'emballement thermique et le vieillissement accéléré</strong> dès que la température interne de cellule dépasse $45.0^\\circ\\text{C}$.
-          Les protocoles industriels classiques (CC-CV) sont purement réactifs, conduisent à des surchauffes et obligent à brider la charge trop tardivement.`
+          starLabel: "Situation & Contexte",
+          title: "Le problème : la température qui compte ne se mesure pas",
+          content: "Pendant mon alternance R&D, j'ai identifié des modèles thermiques « boîte grise », estimé des états non mesurés par filtre de Kalman et construit un contrôle prédictif pour un système confidentiel. Ce dépôt reprend <strong>ces méthodes</strong> sur un problème public : la charge rapide d'une cellule Li-ion.<br>Le vieillissement dépend de la température <strong>à cœur</strong>, alors qu'un BMS ne mesure que le boîtier. Le jeu de données ouvert de Warwick (cellules LG M50 <strong>instrumentées d'un thermocouple interne</strong>, CC BY 4.0) permet de vérifier l'estimation contre la vraie température à cœur."
         },
         {
           num: "Étape 02",
           star: "T",
-          starLabel: "Tâche & Spécifications",
-          title: "Identification Physique & Modélisation Sans Données Privées",
-          content: `Conception intégrale de la chaîne d'identification physique et d'optimisation :
-          • <strong>Modèle Physique Thévenin 2-RC :</strong> Modélisation d'état continue couplant dynamique électrique (résistance ohmique $R_0$, résistance de polarisation $R_1$, capacité $C_1$) et thermique (résistances thermiques de conduction cœur-surface $R_{cs}$ et de convection $R_{sc}$).
-          • <strong>Courbe OCV Ouverte de Référence :</strong> Intégration de la courbe expérimentale de titrage galvanostatique à très bas régime (C/20) issue de la littérature scientifique ouverte (NMC 21700, 3.0V à 4.20V).
-          • <strong>Démarche d'Identification HPPC :</strong> Implémentation du test automobile normé HPPC (Hybrid Pulse Power Characterization) avec injection de bruit capteur réaliste.
-          • <strong>Estimation Sous Contraintes Physiques :</strong> Identification des paramètres par calibration bayésienne MAP (Maximum A Posteriori) pour borner strictement le domaine admissible.`
+          starLabel: "Tâche & Protocole",
+          title: "Un protocole qui ne triche pas",
+          content: "• Identification sur <strong>une seule cellule</strong> (VP010), validation sur deux autres jamais vues (VP011, VP012).<br>• Le thermocouple à cœur n'est <strong>jamais</strong> donné au filtre : il sert uniquement à le noter.<br>• En boucle fermée, le contrôleur tourne sur le modèle de VP010 et le procédé simulé est celui de VP011 ou VP012 (désaccord modèle/procédé), avec capteurs quantifiés.<br>• Tous les chiffres du README sont régénérés depuis les résultats ; la CI échoue s'ils divergent."
         },
         {
           num: "Étape 03",
           star: "A",
-          starLabel: "Action & Architecture Système",
-          title: "Contrôleur MPC à Horizon Fuyant & Schéma Boucle Fermée",
-          content: `• <strong>Horizon Fuyant Prédictif (3 minutes) :</strong> Minimisation en temps réel de $J = W_{\\text{soc}} \\cdot (\\text{SoC}_{\\text{cible}} - \\text{SoC})^2 + W_{\\text{therm}} \\cdot \\max(0, T_{\\text{cœur}} - 40)^2 + W_{\\text{cool}} \\cdot P_{\\text{cool}} + W_{\\text{rate}} \\cdot (\\Delta I)^2$.
-          • <strong>Intégration Numérique RK4 :</strong> Résolution différentielle Runge-Kutta d'ordre 4 des 4 variables d'état couplées ($\text{SoC}$, $V_{\\text{rc}}$, $T_{\\text{cœur}}$, $T_{\\text{surface}}$).
-          • <strong>Optimisation Sous Contraintes :</strong> Méthode SLSQP temps réel garantissant une convergence stable en moins de 45 ms grâce au warm-start et au pré-conditionnement d'état.`,
-          diagram: `┌──────────────────────────────────────────────────────────────────┐
-│              Closed-Loop Battery Fast-Charging MPC               │
-└──────────────────────────────────────────────────────────────────┘
-       ┌──────────────────────────────────────────────────┐
-       │     Reference Trajectory (0% -> 80% Fast SoC)    │
-       └────────────────────────┬─────────────────────────┘
-                                │
-                                ▼
-       ┌──────────────────────────────────────────────────┐
-       │   Receding-Horizon MPC Controller (SLSQP Solver) │
-       │   min J = W_soc·(ΔSoC)² + W_therm·(T-40)² + W_cool│
-       └────────────────────────┬─────────────────────────┘
-                                │ Optimal Command u* = [I*, P_cool*]
-                                ▼
-       ┌──────────────────────────────────────────────────┐
-       │         Actuation: DC Charger & Chiller          │
-       └────────────────────────┬─────────────────────────┘
-                                │ Current I(t), Cooling P(t)
-                                ▼
-       ┌──────────────────────────────────────────────────┐
-       │  2-RC Thevenin + Lumped Thermal Digital Twin     │
-       │  • State-Space ODEs (V_rc1, V_rc2, T_core, T_surf│
-       │  • Parameter Calibration (MAP Bayesian on HPPC)  │
-       └────────────────────────┬─────────────────────────┘
-                                │ Real-Time Feedback (V_term, T_core)
-                                └──────► [ T_core < 45°C Hard Safety Guard ]`
+          starLabel: "Action & Modélisation",
+          title: "Modèle électro-thermique identifié, choix justifiés par les données",
+          content: "• OCV + 1 circuit RC + R0 dépendant de la température (Arrhenius) ; erreur de tension sur cellules de test <strong>4,4 / 3,9 mV</strong>. Un 2e circuit RC n'apporte que 0,15 mV : rejeté.<br>• Thermique à 2 nœuds (cœur/boîtier) avec chaleur entropique réversible, discrétisée exactement (exponentielle de matrice) en PyTorch.<br>• <strong>Identifiabilité vérifiée</strong> (information de Fisher) : avec le boîtier seul, deux paramètres sont corrélés à −0,99 et le problème est mal posé. D'où l'identification sur l'essai instrumenté et un a priori physique pour la capacité du boîtier.<br>• Prédiction à cœur en boucle ouverte sur 548 h de cellules de test : <strong>0,65 / 0,50 °C RMS</strong>.",
+          diagram: ` Warwick LG M50 data (real cells, core thermocouple)
+        │ identification on cell VP010 only
+        ▼
+ OCV + 1RC + R0(T) + 2-node thermal + entropic heat ──► reduced model + adjoint
+        │                                                     │
+        ▼                                                     ▼
+ EKF (I, V, T_casing) ──► T_core estimate ──► MPC (L-BFGS-B, 60 s, horizon 40 min)
+                                                              │ current, cooling
+                                                              ▼
+                                               deterministic safety filter
+                                                              │
+                                                              ▼
+                              plant = model identified on VP011 / VP012`
         },
         {
           num: "Étape 04",
           star: "A",
-          starLabel: "Action & Implémentation Logicielle",
-          title: "Identification Bornée des Paramètres Physiques & Résolution SLSQP",
-          content: `• <strong>Le Défi Central de l'Identification Physique :</strong> En pratique industrielle, ajuster des paramètres de résistance ($R$) et de conductivité/capacité thermique ($C$) sur des signaux bruités sans bornage strict conduit invariablement à des aberrations : les optimiseurs sans contrainte convergent vers des optima mathématiques absurdes (résistances négatives $R < 0$, conductivités infinies) qui violent le second principe de la thermodynamique et font diverger le simulateur prédictif dès qu'il quitte le jeu de calibration.
-          • <strong>La Solution d'Ingénieur (Bornage Physique Strict & Priors MAP) :</strong> J'ai encadré l'identification par des bornes d'admissibilité physique dures ($R_0 \in [10, 50]\\,\\text{m}\\Omega$, $R_{cs} > 0$, conductivités bornées par les limites physiques des matériaux) et une régularisation bayésienne MAP avec distribution a priori log-normale. Le solveur est forcé dans un espace de paramètres physiquement cohérent, garantissant un ajustement stable à $\\text{RMSE} = 0.0021\\,\\text{V}$.
-          • <strong>Convergence Robuste du Contrôleur SLSQP :</strong> Pour éliminer les oscillations numériques du solveur prédictif face aux fronts thermiques abrupts, remplacement des contraintes dures par des pénalités quadratiques douces asymétriques ($\\Phi_{\\text{therm}} = \\max(0, T_{\\text{cœur}} - 40)^2$) couplées à des bornes strictes de tension ($V \\le 4.20\\,\\text{V}$) et de dérivée de courant ($\\Delta I$), assurant une convergence déterministe en $< 45\\,\\text{ms}$.
-          • <strong>Refroidissement Anticipatoire :</strong> Le contrôleur enclenche l'étage de refroidissement liquide actif 90 secondes avant le pic de dissipation thermique de Joule, maintenant le cœur sous 39.5°C et évitant le bridage d'urgence.`
+          starLabel: "Action & Contrôle",
+          title: "EKF, MPC rapide et filtre de sûreté",
+          content: "• <strong>EKF</strong> (forme de Joseph) sur SOC et température à cœur, à partir du courant, de la tension et de la température boîtier.<br>• <strong>MPC économique</strong> sur le courant et le refroidissement : modèle réduit (perturbation singulière) et <strong>gradient adjoint écrit à la main</strong>, validé par différences finies. Le temps de résolution passe de 6,4 s à ~40 ms.<br>• <strong>Filtre de sûreté déterministe</strong> identique pour toutes les stratégies : la sécurité ne dépend pas de l'optimiseur.<br>• Comparaison honnête avec un CC-CV de fiche technique et un BMS à règles bien réglé."
         },
         {
           num: "Étape 05",
           star: "R",
-          starLabel: "Résultats & Benchmarks",
-          title: "Métriques Chiffrées & Comparatif CC-CV",
-          content: `• <strong>Effort Thermique Global :</strong> Réduit de <strong>-79.0%</strong> par rapport au protocole industriel standard CC-CV.
-          • <strong>Pic de Température Cœur :</strong> Maintenu à <strong>39.5°C</strong> contre 45.8°C en CC-CV (qui violait la zone critique des 45°C).
-          • <strong>Précision du Jumeau Numérique (RMSE) :</strong> <strong>RMSE = 0.0021 V</strong> sur la tension aux bornes lors du profil HPPC.
-          • <strong>Validation Logicielle :</strong> 100% des tests unitaires validés (7/7 passés).`
+          starLabel: "Résultats mesurés",
+          title: "Ce qui est démontré, sur cellules jamais vues",
+          content: "• <strong>Température à cœur estimée à 0,23 °C RMS</strong> (p95 0,57 °C) sur 49 h, contre 0,79 °C pour le modèle seul en boucle ouverte.<br>• Canicule (38 °C, refroidissement dégradé) : MPC <strong>28,0 min</strong> pour 10→80 %, contre 27,7 min pour le BMS et 57,7 min en CC-CV, au même pic de température (43,0 °C, limite 45 °C), avec <strong>24 % d'énergie de refroidissement en moins</strong> que le BMS.<br>• À 32 °C : 0,07 Wh de refroidissement contre 0,83 Wh pour le BMS.<br>• Résolution MPC p50 / p95 : 42 / 69 ms pour un pas de contrôle de 60 s."
         },
         {
           num: "Étape 06",
           star: "R",
-          starLabel: "Impact & Enseignements",
-          title: "Enseignements Techniques & Perspectives Industrielles",
-          content: `• Démontre la supériorité du recalage physique borné et de l'optimisation prédictive sous contraintes sur les heuristiques industrielles statiques pour fiabiliser les jumeaux numériques et prolonger la durée de vie des cellules.
-          • Perspectives : Embarquement sur le BMS (Battery Management System) du véhicule via génération de code C ANSI.`
+          starLabel: "Limites & Enseignements",
+          title: "Ce que je retiens",
+          content: "• Le MPC ne charge pas plus vite qu'un BMS bien réglé : son gain est sur l'énergie de refroidissement, parce qu'il anticipe. Je le dis plutôt que de comparer à une référence affaiblie.<br>• Un coût quadratique sur le SOC rendait le MPC plus lent que le BMS ; un coût linéaire lissé a corrigé ce biais de formulation.<br>• L'évaluation a révélé une divergence de l'estimateur de SOC partant d'une cellule vide (segment plat de la table OCV) : corrigée et couverte par un test de non-régression.<br>• Limites : une seule cellule de chaque type, matériel de refroidissement supposé (absent des données), proxy de vieillissement simple."
         }
       ],
-      github: "../2-mpc-battery-thermal-management"
+      github: "https://github.com/quentin-jean-pro/mpc-battery-thermal-management"
     },
 
     "mlops-purchase": {
@@ -543,7 +486,7 @@ const CASE_STUDIES = {
           content: `• L'application rigoureuse des standards de Software Engineering (architecture découplée, typage strict, catalogues versionnés) transforme un script de modélisation fragile en un pipeline industriel robuste et maintenable.`
         }
       ],
-      github: "../3-mlops-purchase-pipeline"
+      github: "https://github.com/quentin-jean-pro/mlops-purchase-pipeline"
     },
 
     "nlp-nutrition": {
@@ -630,7 +573,7 @@ const CASE_STUDIES = {
           content: `• La décomposition agentique avec outillage déterministe est la seule voie viable pour déployer des LLMs sur des cas d'usage à haute criticité (santé, ingénierie, finance).`
         }
       ],
-      github: "../4-multiagent-nutrition-nlp"
+      github: "https://github.com/quentin-jean-pro/multiagent-nutrition-nlp"
     },
 
     "crossvit-vision": {
@@ -715,7 +658,7 @@ const CASE_STUDIES = {
           content: `• Les architectures multi-échelles couplées à des contraintes d'attention régularisée sont indispensables pour éliminer les biais fallacieux en vision industrielle et scientifique.`
         }
       ],
-      github: "../5-crossvit-botanical-vision"
+      github: "https://github.com/quentin-jean-pro/crossvit-botanical-vision"
     },
 
     "weather-app": {
@@ -798,194 +741,137 @@ const CASE_STUDIES = {
           content: `• L'interactivité et la vulgarisation visuelle d'un modèle d'IA sont clés pour son adoption par des utilisateurs métiers non techniques.`
         }
       ],
-      github: "../6-weather-prediction-app"
+      github: "https://github.com/quentin-jean-pro/weather-prediction-app"
     }
   },
 
   en: {
     "datacenter-mcp": {
-      title: "Agentic AI Data Center Platform (FastMCP + LangGraph + Web App + Docker)",
-      category: "Agentic Systems, Cloud Infrastructure & Web Deployment",
-      origin: "R&D Blueprint & Enterprise Transposition — Open Reference Architecture",
+      title: "Governed agent for GPU-cluster operations (MCP + LangGraph)",
+      category: "Agentic Systems & LLM Governance",
+      origin: "Public re-implementation of confidential R&D apprenticeship work",
       steps: [
         {
           num: "Step 01",
           star: "S",
-          starLabel: "Situation & Industrial Context",
-          title: "The Challenge: Two Incompatible Time Scales",
-          content: `This platform is an <strong>open reference blueprint transposing my enterprise R&D expertise</strong>: I applied the methodologies developed in industrial R&D toward the thermal and energy arbitration of AI supercomputer clusters (GPU H100/A100).
-          There is a critical tension across two time horizons:
-          1. The <strong>fast physical loop</strong> (GPU junction temperatures, power capping TDP, dynamic frequency throttling, PUE metrics, and grid carbon intensity in gCO2/kWh).
-          2. The <strong>slow cognitive and contractual loop</strong> (engineer natural language requests: <em>"Need 8x H100 GPUs to benchmark CrossViT before tomorrow 8 AM"</em>, strict SLAs, priority queues).
-          Monolithic APIs risk thermal hardware throttling and contract violations without auditability.`
+          starLabel: "Situation & Context",
+          title: "The problem: letting an LLM act on a physical system",
+          content: "During my R&D apprenticeship I designed an MCP tool server and an agent for a confidential cyber-physical system, under one rule: <strong>the language model qualifies human intent, it never drives actuators</strong>.<br>This repository re-implements that architecture <strong>from scratch</strong> on a public problem: an AI compute cluster (H100/A100 nodes) during a heatwave, with power caps, training deadlines and grid carbon intensity. No company code or data."
         },
         {
           num: "Step 02",
           star: "T",
-          starLabel: "Task & Specifications",
-          title: "Key Objectives & Technical Specifications",
-          content: `End-to-end design, implementation, and containerization:
-          • <strong>Strict Boundary Decoupling:</strong> Separate telemetry hardware actuators from semantic context memory to prevent any LLM hallucination from causing thermal hardware damage.
-          • <strong>Interactive Web Application:</strong> Real-time Streamlit dashboard allowing engineers to submit NLP compute requests, simulate hardware overheating, and tune power capping.
-          • <strong>Reactive Event-Driven Architecture:</strong> Designed a low-latency asynchronous event-notification pattern, pushing user setpoints into controller RAM in under 15 ms without polling.
-          • <strong>Production Containerized Deployment:</strong> Multi-stage <code>Dockerfile</code>, multi-service <code>docker-compose.yml</code> orchestration, and automated GitHub Actions CI.`
+          starLabel: "Task & Requirements",
+          title: "What a CTO expects from an agent in production",
+          content: "• A hallucination or a prompt injection must <strong>never</strong> be able to harm hardware or act on behalf of another user.<br>• Every action must be bounded, self-expiring, arbitrated and audited.<br>• Agent behaviour must be <strong>measured</strong> on the system's actual state, and replayable in CI without an API key.<br>• Work with a free Gemini key, and fall back to another provider (Mistral, OpenAI, Ollama) when rate-limited."
         },
         {
           num: "Step 03",
           star: "A",
-          starLabel: "Action & System Architecture",
-          title: "Dual-Server FastMCP Microservices & Topology Diagram",
-          content: `Strict separation of hardware telemetry from semantic context memory:
-          • <strong>Server 1 (Port 8001 - FastMCP):</strong> GPU cluster telemetry and safety actuators (power capping 200W-450W, clock throttling, job dispatch).
-          • <strong>Server 2 (Port 8002 - FastMCP):</strong> Multi-tenant SLA vector memory (SentenceTransformers <code>all-MiniLM-L6-v2</code> + isolated per-team DuckDB databases).
-          • <strong>LangGraph Orchestrator:</strong> Pydantic structured extraction and multi-step reasoning over SSE transport.`,
-          diagram: `┌────────────────────────────────────────────────────────┐
-│               Green AI Data Center Platform            │
-└────────────────────────────────────────────────────────┘
-          │ (User Request / Natural Language Job)
-          ▼
-┌──────────────────┐       ┌─────────────────────────────┐
-│ Streamlit Web App│ ◄───► │   LangGraph StateGraph      │
-│ (Live Dashboard) │       │ (Structured Pydantic Intent)│
-└──────────────────┘       └──────────────┬──────────────┘
-                                          │
-                  ┌───────────────────────┴───────────────────────┐
-                  ▼                                               ▼
-     ┌─────────────────────────┐                     ┌─────────────────────────┐
-     │  FastMCP Telemetry Svc  │                     │  FastMCP Vector DB Svc  │
-     │       (Port 8001)       │                     │       (Port 8002)       │
-     │ • Thermal Clamping      │                     │ • SentenceTransformers  │
-     │ • Power Capping (W)     │                     │ • DuckDB Multi-Tenant   │
-     │ • Clock Throttling      │                     │ • SLA Context Match     │
-     └────────────┬────────────┘                     └────────────┬────────────┘
-                  │                                               │
-                  ▼                                               ▼
-       [ Prometheus / GPUs ]                             [ Isolated Vector DB ]`
+          starLabel: "Action & Architecture",
+          title: "“The LLM proposes, a deterministic supervisor decides”",
+          content: "• <strong>No actuation tool</strong>: the FastMCP server only exposes read tools and typed <em>intents</em> (power cap, eco mode, node drain, GPU reservation, job deferral).<br>• <strong>Server-side identity</strong> (bearer token over HTTP): no tool takes a user, tenant or priority argument, so the model cannot escalate.<br>• <strong>Supervisor</strong>: RBAC, bounds, 5 min – 8 h TTL, priority by source (assistant &lt; operator &lt; safety), SQLite audit log.<br>• <strong>Deterministic controller</strong>: thermal safety &gt; facility power budget &gt; intents. Intents tune behaviour <em>inside</em> the safe envelope, never widen it.",
+          diagram: `User ──► guardian (pre-flight) ──► LangGraph agent (bounded tool loop)
+                                        │  MCP: read + intent tools only
+                                        ▼
+                    FastMCP server  (identity resolved server-side)
+                                        │
+                                        ▼
+         Supervisor: RBAC · bounds · TTL · priority by source · SQLite audit
+                                        │
+                                        ▼
+         Deterministic controller: thermal safety > power budget > intents
+                                        │
+                                        ▼
+                Cluster simulator (GPU thermals, PUE, grid carbon)`
         },
         {
           num: "Step 04",
           star: "A",
-          starLabel: "Action & Implementation",
-          title: "Hardware Safety Guards, Telemetry Resilience & Schema Contracts",
-          content: `• <strong>Temporal Decoupling & Hardware Invariants:</strong> Strict architectural separation between the local fast control loop (100% autonomous and deterministic) and the high-level distant agent: zero time-critical dependency on the LLM (which can take several minutes on resource-constrained targets) to guarantee machine safety.
-          • <strong>Telemetry Dropout Resilience & Stale Data Guard:</strong> Robust fault handling for dropped InfluxDB telemetry packets: interpolation over transient dropouts, and automatic fallback to a safe degraded state if sensor data goes stale (> maximum TTL threshold), preventing obsolete control commands.
-          • <strong>Immutable Interface Contracts:</strong> Rigid Pydantic JSON contract envelopes (<code>execution_status</code>, <code>system_context</code>, <code>db_trace</code>) guaranteeing zero dashboard crashes even under microservice timeouts.
-          • <strong>Embedding Model Migration Pipeline:</strong> Clean re-indexing and schema migration workflows ensuring database vector integrity across embedding model and dimension updates.`
+          starLabel: "Action & Engineering",
+          title: "LLM providers, memory and reproducibility",
+          content: "• <strong>Multi-provider LLM client</strong> over REST (native Gemini + any OpenAI-compatible API), retries on 429/5xx honouring the server's <code>retryDelay</code>, automatic fallback to a second provider.<br>• <strong>Consistent embeddings</strong>: each vector is stored with its <code>provider/model@dim</code> space, search never mixes spaces, switching model requires an explicit re-index. No silent fallback: vectors from different models are not comparable.<br>• <strong>Record / replay</strong> of LLM exchanges (cassettes keyed by request hash): CI replays the real model's behaviour without a key.<br>• Per-tenant DuckDB memory, input guardian (injections, invisible characters), JSON error envelope on every tool."
         },
         {
           num: "Step 05",
           star: "R",
-          starLabel: "Results & Benchmarks",
-          title: "Numerical Metrics & End-to-End Validation",
-          content: `• <strong>End-to-End Latency:</strong> &lt; 380 ms for semantic retrieval and telemetry audit.
-          • <strong>Turnkey Deployment:</strong> Fully reproducible in a single <code>docker compose up</code> command.
-          • <strong>Fault Tolerance:</strong> 100% of hardware communication errors intercepted with deterministic fallback messages.
-          • <strong>Test Coverage:</strong> Automated unit test suite verifying schema serialization, safety boundaries, and cosine similarity.`
+          starLabel: "Measured Results",
+          title: "Evaluation scored on supervisor state, not on wording",
+          content: "• <strong>15/15 scenarios</strong> passed live with <code>gemini</code>: read 3/3, actions 6/6, refusals 4/4, security 2/2 (including an indirect injection hidden in a data field).<br>• The first prompt version scored <strong>13/15</strong>: asked to remove a cap, the model created an opposite one and claimed it was removed. The evaluation caught it; fixed with an explicit rule and kept on record.<br>• Median latency 3.36 s per scenario, 44,390 tokens for the suite.<br>• Simulated heatwave: eco mode removes GPU overheating (88 → 0 node-minutes above 80 °C) but <strong>misses a deadline</strong> (4/4 → 3/4), a trade-off the agent explains and a human decides."
         },
         {
           num: "Step 06",
           star: "R",
-          starLabel: "Impact & Takeaways",
-          title: "Engineering Takeaways & Cloud Perspectives",
-          content: `• Validates the Model Context Protocol (MCP) as an effective standard to secure autonomous agents on critical cloud infrastructure: strict hardware privilege isolation, complete auditability, and deterministic JSON contracts.
-          • Perspectives: Integration of predictive carbon arbitration to schedule non-critical workloads during high renewable grid supply.`
+          starLabel: "Limits & Lessons",
+          title: "Takeaways",
+          content: "• Safety comes from the <strong>tool surface</strong> and the supervisor, not from the prompt: the input guardian is a first filter, not the boundary.<br>• 15 scenarios on one model are a regression suite, not a benchmark; numbers move with the model version.<br>• The simulator is deliberately simple (lumped GPU thermals, synthetic carbon profile): it makes decisions consequential, it does not model a real facility."
         }
       ],
-      github: "../1-agentic-datacenter-mcp"
+      github: "https://github.com/quentin-jean-pro/agentic-datacenter-mcp"
     },
 
     "mpc-battery": {
-      title: "Model Predictive Control (MPC) & EV Battery Digital Twin (Fast-Charging)",
-      category: "Predictive Control & Clean Mobility R&D",
-      origin: "R&D Blueprint & Enterprise Transposition — Open Reference Architecture",
+      title: "Li-ion battery thermal management: identification, EKF and MPC on real data",
+      category: "System Identification, Estimation & Predictive Control",
+      origin: "Public re-implementation of confidential R&D apprenticeship work",
       steps: [
         {
           num: "Step 01",
           star: "S",
-          starLabel: "Situation & Industrial Context",
-          title: "The Challenge: Reconciling Charging Speed with Battery Degradation",
-          content: `This platform is an <strong>open reference blueprint transposing my enterprise R&D expertise</strong> in physical system identification and predictive control (MPC). I applied these formal methods toward a critical clean tech challenge: fast-charging electric vehicle lithium-ion battery packs.
-          Charging rate is constrained by two critical physical boundaries:
-          1. <strong>Lithium metal plating</strong> triggered by overvoltage ($V > 4.20\\text{V}$).
-          2. <strong>Thermal runaway and accelerated aging</strong> whenever internal cell core temperature exceeds $45.0^\\circ\\text{C}$.
-          Standard industrial CC-CV profiles are purely reactive, cause severe overheating, and throttle too late.`
+          starLabel: "Situation & Context",
+          title: "The problem: the temperature that matters is not measured",
+          content: "During my R&D apprenticeship I identified grey-box thermal models, estimated unmeasured states with Kalman filtering and built predictive control for a confidential system. This repository applies <strong>those methods</strong> to a public problem: fast charging of a Li-ion cell.<br>Ageing depends on the <strong>core</strong> temperature, while a BMS only measures the casing. The open Warwick dataset (LG M50 cells <strong>instrumented with an internal thermocouple</strong>, CC BY 4.0) makes it possible to check the estimate against the true core temperature."
         },
         {
           num: "Step 02",
           star: "T",
-          starLabel: "Task & Specifications",
-          title: "Physical System Identification & Zero-NDA Modeling",
-          content: `End-to-end design of the physical identification and optimization pipeline:
-          • <strong>2-RC Thevenin Physical Model:</strong> Continuous state-space dynamics coupling electrical states (ohmic resistance $R_0$, charge transfer resistance $R_1$, capacitance $C_1$) with thermal dynamics (core-to-surface conduction resistance $R_{cs}$ and surface convection resistance $R_{sc}$).
-          • <strong>Open Experimental OCV:</strong> Calibrated against standard laboratory low-rate (C/20) galvanostatic titration curves from open literature (NMC 21700, 3.0V to 4.20V).
-          • <strong>HPPC Identification Protocol:</strong> Implemented the standardized automotive Hybrid Pulse Power Characterization test with realistic sensor noise injection.
-          • <strong>Estimation Under Physical Constraints:</strong> Parameter identification via Bayesian MAP (Maximum A Posteriori) calibration enforcing strict physical parameter admissibility.`
+          starLabel: "Task & Protocol",
+          title: "A protocol that does not cheat",
+          content: "• Identification on <strong>one cell only</strong> (VP010), validation on two unseen cells (VP011, VP012).<br>• The core thermocouple is <strong>never</strong> fed to the filter, only used to score it.<br>• In closed loop the controller runs on the VP010 model while the simulated plant is VP011 or VP012 (model/plant mismatch), with quantised sensors.<br>• Every number in the README is regenerated from results; CI fails if they drift."
         },
         {
           num: "Step 03",
           star: "A",
-          starLabel: "Action & System Architecture",
-          title: "Receding-Horizon MPC Controller & Closed-Loop Diagram",
-          content: `• <strong>Predictive Receding Horizon (3 minutes):</strong> Real-time minimization of multi-objective cost $J = W_{\\text{soc}} \\cdot (\\text{SoC}_{\\text{ref}} - \\text{SoC})^2 + W_{\\text{thermal}} \\cdot \\max(0, T - 40)^2 + W_{\\text{cool}} \\cdot P + W_{\\text{rate}} \\cdot (\\Delta I)^2$.
-          • <strong>RK4 Numerical Integration:</strong> 4th-Order Runge-Kutta differential state solver for all 4 coupled state variables ($\text{SoC}$, $V_{\\text{rc}}$, $T_{\\text{core}}$, $T_{\\text{surface}}$).
-          • <strong>Constrained SLSQP Solver:</strong> Real-time deterministic convergence in under 45 ms leveraging state warm-starts and preconditioning.`,
-          diagram: `┌──────────────────────────────────────────────────────────────────┐
-│              Closed-Loop Battery Fast-Charging MPC               │
-└──────────────────────────────────────────────────────────────────┘
-       ┌──────────────────────────────────────────────────┐
-       │     Reference Trajectory (0% -> 80% Fast SoC)    │
-       └────────────────────────┬─────────────────────────┘
-                                │
-                                ▼
-       ┌──────────────────────────────────────────────────┐
-       │   Receding-Horizon MPC Controller (SLSQP Solver) │
-       │   min J = W_soc·(ΔSoC)² + W_therm·(T-40)² + W_cool│
-       └────────────────────────┬─────────────────────────┘
-                                │ Optimal Command u* = [I*, P_cool*]
-                                ▼
-       ┌──────────────────────────────────────────────────┐
-       │         Actuation: DC Charger & Chiller          │
-       └────────────────────────┬─────────────────────────┘
-                                │ Current I(t), Cooling P(t)
-                                ▼
-       ┌──────────────────────────────────────────────────┐
-       │  2-RC Thevenin + Lumped Thermal Digital Twin     │
-       │  • State-Space ODEs (V_rc1, V_rc2, T_core, T_surf│
-       │  • Parameter Calibration (MAP Bayesian on HPPC)  │
-       └────────────────────────┬─────────────────────────┘
-                                │ Real-Time Feedback (V_term, T_core)
-                                └──────► [ T_core < 45°C Hard Safety Guard ]`
+          starLabel: "Action & Modelling",
+          title: "Identified electro-thermal model, choices backed by data",
+          content: "• OCV + 1 RC branch + temperature-dependent R0 (Arrhenius); voltage error on test cells <strong>4.4 / 3.9 mV</strong>. A second RC branch gains only 0.15 mV: rejected.<br>• 2-node thermal model (core/casing) with reversible entropic heat, discretised exactly (matrix exponential) in PyTorch.<br>• <strong>Identifiability checked</strong> (Fisher information): from the casing alone two parameters correlate at −0.99 and the problem is ill-posed, hence identification on the instrumented test with a physical prior on the casing heat capacity.<br>• Open-loop core prediction over 548 h of test cells: <strong>0.65 / 0.50 °C RMS</strong>.",
+          diagram: ` Warwick LG M50 data (real cells, core thermocouple)
+        │ identification on cell VP010 only
+        ▼
+ OCV + 1RC + R0(T) + 2-node thermal + entropic heat ──► reduced model + adjoint
+        │                                                     │
+        ▼                                                     ▼
+ EKF (I, V, T_casing) ──► T_core estimate ──► MPC (L-BFGS-B, 60 s, horizon 40 min)
+                                                              │ current, cooling
+                                                              ▼
+                                               deterministic safety filter
+                                                              │
+                                                              ▼
+                              plant = model identified on VP011 / VP012`
         },
         {
           num: "Step 04",
           star: "A",
-          starLabel: "Action & Implementation",
-          title: "Physically Bounded Identification & SLSQP Solver Stabilization",
-          content: `• <strong>The Core Physical Identification Challenge:</strong> In real-world engineering, fitting resistance ($R$) and thermal capacitance/conductivity ($C$) parameters on noisy telemetry without strict physical boundaries inevitably leads to numerical failure: unconstrained optimizers drift toward absurd values (negative resistances $R < 0$, infinite heat conductivities) that minimize mathematical fitting error but violate the second law of thermodynamics and cause predictive simulations to blow up outside calibration windows.
-          • <strong>Engineering Solution (Strict Physical Box Bounds & MAP Priors):</strong> I bounded the parameter space with hard physical constraints ($R_0 \in [10, 50]\\,\\text{m}\\Omega$, $R_{cs} > 0$, material-bound thermal conductances) combined with log-normal Bayesian MAP prior distributions. The optimizer is strictly confined to thermodynamically valid territory, achieving reliable identification at $\\text{RMSE} = 0.0021\\,\\text{V}$.
-          • <strong>SLSQP Controller Stabilization:</strong> To resolve solver stalling on steep thermal gradients, replaced brittle hard constraints with smooth asymmetric quadratic penalties ($\\Phi_{\\text{therm}} = \\max(0, T_{\\text{core}} - 40)^2$) paired with hard clamps on terminal voltage ($V \\le 4.20\\,\\text{V}$) and current slew rate ($\\Delta I$), guaranteeing deterministic convergence in $< 45\\,\\text{ms}$.
-          • <strong>Anticipatory Active Cooling:</strong> The predictive controller activates the liquid chiller pump 90 seconds before the peak Joule heating transient, maintaining core temperature at 39.5°C and eliminating reactive throttling.`
+          starLabel: "Action & Control",
+          title: "EKF, fast MPC and safety filter",
+          content: "• <strong>EKF</strong> (Joseph form) on SOC and core temperature from current, voltage and casing temperature.<br>• <strong>Economic MPC</strong> on current and cooling: reduced model (singular perturbation) with a <strong>hand-written adjoint gradient</strong>, checked against finite differences. Solve time down from 6.4 s to ~40 ms.<br>• <strong>Deterministic safety filter</strong>, identical for every strategy: safety does not depend on the optimiser.<br>• Fair comparison with a datasheet CC-CV and a well-tuned rule-based BMS."
         },
         {
           num: "Step 05",
           star: "R",
-          starLabel: "Results & Benchmarks",
-          title: "Comparative Benchmarks vs Industry Standard CC-CV",
-          content: `• <strong>Total Thermal Degradation Effort:</strong> Reduced by <strong>-79.0%</strong> compared to standard industrial CC-CV.
-          • <strong>Core Peak Temperature:</strong> Maintained at <strong>39.5°C</strong> vs 45.8°C for CC-CV (which violated the safety limit).
-          • <strong>Digital Twin Accuracy (RMSE):</strong> <strong>RMSE = 0.0021 V</strong> on terminal voltage during standard HPPC verification.
-          • <strong>Automated Testing:</strong> 100% of unit tests verified (7/7 passed).`
+          starLabel: "Measured Results",
+          title: "What is shown, on unseen cells",
+          content: "• <strong>Core temperature estimated to 0.23 °C RMS</strong> (p95 0.57 °C) over 49 h, vs 0.79 °C for the open-loop model.<br>• Heatwave (38 °C, derated cooling): MPC <strong>28.0 min</strong> for 10→80 %, vs 27.7 min for the BMS and 57.7 min for CC-CV, at the same peak temperature (43.0 °C, limit 45 °C), with <strong>24 % less cooling energy</strong> than the BMS.<br>• At 32 °C: 0.07 Wh of cooling vs 0.83 Wh for the BMS.<br>• MPC solve p50 / p95: 42 / 69 ms for a 60 s control step."
         },
         {
           num: "Step 06",
           star: "R",
-          starLabel: "Impact & Takeaways",
-          title: "Technical Takeaways & Industrial Deployment",
-          content: `• Proves that physically bounded system identification coupled with predictive control significantly outperforms static industrial charging heuristics in preserving cell health.
-          • Perspectives: Embedded deployment on automotive Battery Management Systems (BMS) via ANSI C code generation.`
+          starLabel: "Limits & Lessons",
+          title: "Takeaways",
+          content: "• The MPC does not charge faster than a well-tuned BMS: its gain is cooling energy, because it anticipates. I say so rather than compare against a weakened baseline.<br>• A quadratic SOC cost made the MPC slower than the BMS; a smoothed linear cost fixed that formulation bias.<br>• The evaluation exposed a SOC-estimator divergence when starting from an empty cell (flat OCV end segment): fixed and covered by a regression test.<br>• Limits: one cell per role, assumed cooling hardware (not in the data), simple ageing proxy."
         }
       ],
-      github: "../2-mpc-battery-thermal-management"
+      github: "https://github.com/quentin-jean-pro/mpc-battery-thermal-management"
     },
 
     "mlops-purchase": {
@@ -1069,7 +955,7 @@ const CASE_STUDIES = {
           content: `• Disciplined software engineering (type checking, versioned catalogs, modular nodes) is the critical boundary that turns exploratory notebooks into production-grade systems.`
         }
       ],
-      github: "../3-mlops-purchase-pipeline"
+      github: "https://github.com/quentin-jean-pro/mlops-purchase-pipeline"
     },
 
     "nlp-nutrition": {
@@ -1156,7 +1042,7 @@ const CASE_STUDIES = {
           content: `• Combining agentic graph orchestration with deterministic calculation tools is the gold standard for high-stakes AI applications.`
         }
       ],
-      github: "../4-multiagent-nutrition-nlp"
+      github: "https://github.com/quentin-jean-pro/multiagent-nutrition-nlp"
     },
 
     "crossvit-vision": {
@@ -1241,7 +1127,7 @@ const CASE_STUDIES = {
           content: `• Multi-scale token exchange coupled with explicit attention regularization is vital to eliminate spurious correlations in scientific computer vision.`
         }
       ],
-      github: "../5-crossvit-botanical-vision"
+      github: "https://github.com/quentin-jean-pro/crossvit-botanical-vision"
     },
 
     "weather-app": {
@@ -1324,7 +1210,7 @@ const CASE_STUDIES = {
           content: `• Visual interactivity and explainable AI interfaces are critical for trust and adoption by non-technical domain stakeholders.`
         }
       ],
-      github: "../6-weather-prediction-app"
+      github: "https://github.com/quentin-jean-pro/weather-prediction-app"
     }
   }
 };

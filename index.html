@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Quentin JEAN — AI Engineer & R&D Researcher | Systèmes Agentiques, MPC & MLOps</title>
   <meta name="description" content="Portfolio d'ingénieur en IA spécialisé en architectures agentiques (MCP, LangGraph), contrôle prédictif (MPC), MLOps et Deep Learning appliqué aux systèmes industriels.">
-  <link rel="stylesheet" href="assets/css/style.css?v=1.5">
+  <link rel="stylesheet" href="assets/css/style.css?v=1.6">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -136,23 +136,23 @@
           <div class="card-header-bar card-header-agentic"></div>
           <div class="project-body">
             <div class="project-meta">
-              <span class="project-category category-agentic" data-i18n="p1_cat">Systèmes Agentiques, Cloud & App</span>
-              <span class="project-origin-pill project-origin-industry" data-i18n="p1_origin">Maquette d'Usage & Exploitation R&D</span>
+              <span class="project-category category-agentic" data-i18n="p1_cat">Systèmes Agentiques & Gouvernance LLM</span>
+              <span class="project-origin-pill project-origin-industry" data-i18n="p1_origin">Transposition publique d'un travail d'alternance R&D</span>
             </div>
-            <h3 class="project-title" data-i18n="p1_title">Green AI Data Center Platform (FastMCP + LangGraph + App Web)</h3>
+            <h3 class="project-title" data-i18n="p1_title">Agent Gouverné pour Cluster GPU (FastMCP + LangGraph)</h3>
             <p class="project-desc" data-i18n="p1_desc">
-              Maquette d'usage et d'exploitation de mes compétences R&D entreprise : plateforme complète avec microservices FastMCP bicéphales (ports 8001/8002), orchestrateur LangGraph, application web interactive de supervision et déploiement conteneurisé Docker-Compose.
+              Le LLM propose, un superviseur déterministe décide : outils MCP de lecture et d'intention uniquement, identité côté serveur, intentions bornées qui expirent, arbitrées et auditées. Multi-fournisseurs (Gemini, API compatibles OpenAI) avec embeddings cohérents.
             </p>
             <div class="project-tags">
-              <span class="tag-sm">FastMCP (SSE)</span>
+              <span class="tag-sm">FastMCP</span>
               <span class="tag-sm">LangGraph</span>
-              <span class="tag-sm">Application Web</span>
-              <span class="tag-sm">Docker & Compose</span>
-              <span class="tag-sm">DuckDB Vector</span>
-              <span class="tag-sm">Pydantic V2</span>
+              <span class="tag-sm">Gouvernance LLM</span>
+              <span class="tag-sm">Gemini / OpenAI-compatible</span>
+              <span class="tag-sm">DuckDB</span>
+              <span class="tag-sm">Évaluation & CI</span>
             </div>
             <div class="project-metrics-callout" data-i18n="p1_metrics">
-              ⚡ <strong>Déploiement Web & Production :</strong> Dashboard interactif temps réel, architecture microservices événementielle, contrats JSON stricts et 100% libre de secret de fabrique.
+              ✅ <strong>Évaluation notée sur l'état du système :</strong> 15/15 scénarios en direct (dont injections de prompt), rejoués en CI sans clé d'API.
             </div>
             <div class="project-actions">
               <button class="btn btn-primary btn-study" data-study="datacenter-mcp">
@@ -167,23 +167,23 @@
           <div class="card-header-bar card-header-mpc"></div>
           <div class="project-body">
             <div class="project-meta">
-              <span class="project-category category-mpc" data-i18n="p2_cat">Contrôle Prédictif (MPC)</span>
-              <span class="project-origin-pill project-origin-industry" data-i18n="p2_origin">Maquette d'Usage & Exploitation R&D</span>
+              <span class="project-category category-mpc" data-i18n="p2_cat">Identification, Estimation & MPC</span>
+              <span class="project-origin-pill project-origin-industry" data-i18n="p2_origin">Transposition publique d'un travail d'alternance R&D</span>
             </div>
-            <h3 class="project-title" data-i18n="p2_title">MPC Fast-Charging & Jumeau Numérique Batterie EV</h3>
+            <h3 class="project-title" data-i18n="p2_title">Gestion Thermique Batterie Li-ion sur Données Réelles (EKF + MPC)</h3>
             <p class="project-desc" data-i18n="p2_desc">
-              Maquette d'usage et d'exploitation de mes compétences R&D entreprise : identification de paramètres physiques (résistances, conductivités thermiques) sous bornes réalistes et contrôleur prédictif à horizon fuyant (SLSQP temps réel < 0.5s) couplé à un jumeau numérique 2-RC Thévenin sur profil normé HPPC.
+              Modèle électro-thermique identifié sur une cellule LG M50 instrumentée, validé sur deux cellules jamais vues ; EKF estimant la température à cœur sans la mesurer ; MPC économique à gradient adjoint face à un BMS bien réglé.
             </p>
             <div class="project-tags">
-              <span class="tag-sm">Contrôle Prédictif (MPC)</span>
-              <span class="tag-sm">Identification de Paramètres (R & C)</span>
-              <span class="tag-sm">Bornes Physiques Strictes</span>
-              <span class="tag-sm">Jumeau Numérique 2-RC</span>
-              <span class="tag-sm">Profil Normé HPPC</span>
-              <span class="tag-sm">SciPy SLSQP</span>
+              <span class="tag-sm">Identification de systèmes</span>
+              <span class="tag-sm">PyTorch</span>
+              <span class="tag-sm">Filtre de Kalman (EKF)</span>
+              <span class="tag-sm">MPC économique</span>
+              <span class="tag-sm">Gradient adjoint</span>
+              <span class="tag-sm">Données réelles LG M50</span>
             </div>
             <div class="project-metrics-callout" data-i18n="p2_metrics">
-              📊 <strong>Démarche R&D :</strong> Identification physique bornée (RMSE = 0.0021V sur HPPC), -79.0% d'effort thermique par rapport à CC-CV et pic T < 42.1°C.
+              📊 <strong>Sur cellules jamais vues :</strong> température à cœur estimée à 0,23 °C RMS ; à 38 °C, même vitesse de charge que le BMS avec 24 % d'énergie de refroidissement en moins.
             </div>
             <div class="project-actions">
               <button class="btn btn-primary btn-study" data-study="mpc-battery">
@@ -496,6 +496,6 @@
     </div>
   </div>
 
-  <script src="assets/js/main.js?v=1.5"></script>
+  <script src="assets/js/main.js?v=1.6"></script>
 </body>
 </html>
